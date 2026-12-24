@@ -454,3 +454,4 @@ input,select{border-color:#d4cab9}
 .about-book-list .book-byline{margin:4px 0 2px;line-height:1.35;font-size:.88em}
 .about-book-list .book-summary{margin:2px 0 0;line-height:1.4;font-size:.88em}
 .about-book-groups{display:block!important;columns:2 240px;column-gap:40px}.about-book-group{break-inside:auto;margin-bottom:22px}.about-book-group h4{break-after:avoid}.about-book-list li{break-inside:avoid;page-break-inside:avoid}.book-publisher{font-size:.85em;white-space:nowrap;margin-left:.25em}.book-copyright-note{font-size:.9rem;line-height:1.6;max-width:68ch;margin:1.2rem 0 .6rem;opacity:.85}
+#todayCalendar .day-more .day-names{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 0;margin:6px 0 0;padding:0;list-style:none}#todayCalendar .day-more .day-entry{display:inline-flex;align-items:baseline;margin:0;padding:0}#todayCalendar .day-more .day-entry:not(:last-child)::after{content:"·";margin:0 .6rem;opacity:.5}

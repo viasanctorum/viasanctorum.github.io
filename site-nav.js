@@ -42,7 +42,7 @@ refreshSiteNavigation();window.addEventListener('reading-list-changed',refreshSi
  const clean=()=>{const u=new URL(location.href);for(const k of [...u.searchParams.keys()])if(k.startsWith('_x_tr_'))u.searchParams.delete(k);return u;};
  const current=proxied?(new URL(location.href).searchParams.get('_x_tr_tl')||''):'en';
  function go(code){
-  if(code==='en'){store.set('en');if(proxied){const u=clean();u.hostname=originalHost;u.protocol='https:';u.port='';location.href=u.href;}return;}
+  if(code==='en'){store.set('en');if(proxied){const u=clean();u.hostname=originalHost;u.protocol='https:';u.port='';u.searchParams.set('vs_lang','en');location.href=u.href;}return;}
   store.set(code);if(!canProxy)return;
   const u=clean();u.hostname=originalHost.replace(/-/g,'--').replace(/\./g,'-')+'.translate.goog';u.protocol='https:';u.port='';
   u.searchParams.set('_x_tr_sl','en');u.searchParams.set('_x_tr_tl',code);u.searchParams.set('_x_tr_hl',code);u.searchParams.set('_x_tr_pto','wapp');location.href=u.href;}
@@ -59,8 +59,9 @@ refreshSiteNavigation();window.addEventListener('reading-list-changed',refreshSi
  document.addEventListener('click',e=>{if(!wrap.contains(e.target))close();});
  document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
  if(proxied||!canProxy)return;
- // Return visits: a reader who chose a language goes straight to it.
- const saved=store.get();if(saved&&saved!=='en'&&L[saved]){go(saved);return;}
+ // No automatic redirects: a reader always lands on the English site and chooses a translation from the menu. Coming back from a translated copy (?vs_lang=en) settles on English.
+ {const u=new URL(location.href);if(u.searchParams.get('vs_lang')==='en'){store.set('en');u.searchParams.delete('vs_lang');history.replaceState(null,'',u.pathname+u.search+u.hash);}}
+ const saved=store.get();
  if(saved)return;
  // First visit: offer the browser's language once, in that language and in English.
  const nav=(typeof navigator!=='undefined'&&(navigator.languages||[navigator.language]))||[];
