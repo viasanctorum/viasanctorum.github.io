@@ -6,6 +6,14 @@ let mapClusters=null,areaFilter=null;
 /* Town-level pins mark only the town (the exact grave, church or spot is not located), so they are hidden unless the visitor asks for them. */
 const townLevel=p=>{const x=p?.precision||'';return /^(Town|Village|Area|City)\b/i.test(x)||/marker at (town|village|city) coordinates/i.test(x);};
 let townHiddenCount=0;
+/* Pin categories the visitor can show or hide: tombs and relics kept today, martyrdom sites, and historic burials whose tomb no longer survives or is only recorded. */
+const PIN_KINDS=['tomb','martyr','historic'];
+const pinKind=p=>{const t=p?.type||'',x=p?.precision||'';if(t==='Historic burial site'||/destroyed|site of (?:the )?(?:former|lost|original)|former (?:tomb|grave|burial)|historic burial/i.test(x))return 'historic';if(t==='Martyrdom site')return 'martyr';if(t==='Tomb'||t==='Relics')return 'tomb';return '';};
+let pinKindsShown=(()=>{try{const v=JSON.parse(localStorage.getItem('via-sanctorum-pin-kinds')||'null');if(Array.isArray(v))return new Set(v.filter(k=>PIN_KINDS.includes(k)));}catch{}return new Set(PIN_KINDS);})();
+function pinKindAllowed(p){if(!Number.isFinite(p?.lat))return true;const k=pinKind(p);return !k||pinKindsShown.has(k);}
+function syncPinKindButtons(){document.querySelectorAll('[data-pin-kind]').forEach(b=>{const on=pinKindsShown.has(b.dataset.pinKind);b.setAttribute('aria-pressed',String(on));b.classList.toggle('off',!on);});}
+function togglePinKind(k){if(pinKindsShown.has(k))pinKindsShown.delete(k);else pinKindsShown.add(k);try{localStorage.setItem('via-sanctorum-pin-kinds',JSON.stringify([...pinKindsShown]));}catch{}syncPinKindButtons();if(typeof applyFilters==='function')applyFilters(false);}
+if(typeof document!=='undefined'&&typeof document.addEventListener==='function'){document.addEventListener('click',ev=>{const b=ev.target.closest?.('[data-pin-kind]');if(b){ev.preventDefault();togglePinKind(b.dataset.pinKind);}});document.addEventListener('DOMContentLoaded',syncPinKindButtons);}
 let showTownPins=(()=>{try{return localStorage.getItem('via-sanctorum-town-pins')==='1';}catch{return false;}})();
 function setTownPins(on){showTownPins=!!on;try{localStorage.setItem('via-sanctorum-town-pins',showTownPins?'1':'0');}catch{}if($('#mapTownPins'))$('#mapTownPins').checked=showTownPins;}
 const townPinsApply=()=>!!$('#mapTownPins');
@@ -55,7 +63,7 @@ function initMap(){
  else $('#mapClusterNotice').textContent='Clustering unavailable; zoom in to separate places.';
  map.on('click',()=>map.scrollWheelZoom.enable());map.on('moveend',()=>{try{const c=map.getCenter();localStorage.setItem('via-sanctorum-map-view',JSON.stringify({center:[c.lat,c.lng],zoom:map.getZoom()}));}catch{}});
 }
-function icon(p){const index=route.findIndex(id=>siteKey(byId(id))===siteKey(p));const family='';return L.divIcon({className:'map-pin',html:`<div class="pin-inner ${family} ${p.type==='Martyrdom site'?'martyr':p.type==='Historic burial site'?'historic':p.type==='Memorial'?'memorial':''} ${index>=0?'in-route':''}"><span>${index>=0?index+1:p.type==='Martyrdom site'?'✣':p.type==='Memorial'?'◇':'✦'}</span></div>`,iconSize:[32,36],iconAnchor:[16,35],popupAnchor:[0,-30]});}
+function icon(p){const index=route.findIndex(id=>siteKey(byId(id))===siteKey(p));const family='';return L.divIcon({className:'map-pin',html:`<div class="pin-inner ${family} ${pinKind(p)==='martyr'?'martyr':pinKind(p)==='historic'?'historic':p.type==='Memorial'?'memorial':''} ${index>=0?'in-route':''}"><span>${index>=0?index+1:p.type==='Martyrdom site'?'✣':p.type==='Memorial'?'◇':'✦'}</span></div>`,iconSize:[32,36],iconAnchor:[16,35],popupAnchor:[0,-30]});}
 /* A popup taller than the free part of the map makes Leaflet pan the pin off screen, the cluster layer drops it, and the popup closes. Keep the list inside the space left under the toolbar and let it scroll. */
 function popupTopInset(){const toolbar=document.querySelector('.map-toolbar'),mapElement=$('#map');return mapPage()&&window.matchMedia?.('(max-width:700px)').matches&&toolbar&&mapElement?Math.max(30,toolbar.getBoundingClientRect().bottom-mapElement.getBoundingClientRect().top+16):30;}
 function popupMaxHeight(){const mapElement=$('#map');if(!mapElement)return 360;const free=mapElement.clientHeight-popupTopInset()-110;return Math.max(150,Math.min(360,free));}
