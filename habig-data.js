@@ -6573,11 +6573,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Martyr"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-paul-heath"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -6595,7 +6595,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-giuseppe-benedetto-cottolengo",
@@ -13454,11 +13454,11 @@ const HABIG_CATALOGUE={
         "Second Order",
         "Virgin"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-beatrice-silva"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -13479,7 +13479,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": true,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-john-francis-burte-apollinaris-morel-severin-girault-john-baptist-triquerie",
@@ -15688,11 +15688,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Martyr"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-daniel-companions"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -15710,7 +15710,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-victricius-weiss",
@@ -20317,11 +20317,11 @@ const HABIG_CATALOGUE={
         "Martyr",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-daniel-companions"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -20339,7 +20339,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-deodatus-aquitaine",
@@ -20740,11 +20740,11 @@ const HABIG_CATALOGUE={
         "Martyr",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-daniel-companions"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -20762,7 +20762,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-leo",
@@ -20786,11 +20786,11 @@ const HABIG_CATALOGUE={
         "Martyr",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-daniel-companions"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -20808,7 +20808,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-nicholas",
@@ -20832,12 +20832,13 @@ const HABIG_CATALOGUE={
         "Martyr",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-daniel-companions"
+      ],
       "readingIds": [
         "reading-butler-nilus-rossano",
         "reading-habig-nicholas-forcapalena",
-        "reading-habig-daniel-companions",
         "reading-habig-nicholas-factor"
       ],
       "currentStatus": null,
@@ -20857,7 +20858,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-nicholas-tavelich",
@@ -21063,11 +21064,11 @@ const HABIG_CATALOGUE={
         "Martyr",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-daniel-companions"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -21085,7 +21086,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-stephen-cuneo",
@@ -48588,8 +48589,8 @@ const HABIG_CATALOGUE={
   "summary": {
     "indexEntries": 1040,
     "eligibleLeads": 1038,
-    "mappedEntries": 202,
-    "readingEntries": 264,
+    "mappedEntries": 210,
+    "readingEntries": 256,
     "unmatchedLeads": 572,
     "currentFranciscanCalendarCitations": 36
   }
