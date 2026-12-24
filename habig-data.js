@@ -12807,11 +12807,11 @@ const HABIG_CATALOGUE={
         "Second Order",
         "Virgin"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-paula-montaldi"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -12829,7 +12829,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-pius-x",
@@ -48587,8 +48587,8 @@ const HABIG_CATALOGUE={
   "summary": {
     "indexEntries": 1040,
     "eligibleLeads": 1038,
-    "mappedEntries": 190,
-    "readingEntries": 276,
+    "mappedEntries": 191,
+    "readingEntries": 275,
     "unmatchedLeads": 572,
     "currentFranciscanCalendarCitations": 36
   }
