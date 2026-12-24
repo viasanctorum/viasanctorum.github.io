@@ -1,0 +1,4 @@
+'use strict';
+let profilePreviewMaps=[];
+function clearProfileMaps(){for(const map of profilePreviewMaps)map.remove();profilePreviewMaps=[];}
+function mountProfileMaps(){clearProfileMaps();if(!window.L)return;document.querySelectorAll('[data-profile-map]').forEach(el=>{const p=[...PLACES,...SACRED_SITES].find(p=>p.id===el.dataset.profileMap);if(!p)return;const map=L.map(el,{zoomControl:false,attributionControl:false,dragging:false,scrollWheelZoom:false,doubleClickZoom:false,boxZoom:false,keyboard:false,touchZoom:false}).setView([p.lat,p.lng],14);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18}).addTo(map);L.circleMarker([p.lat,p.lng],{radius:9,weight:3,color:'#fffdf9',fillColor:'#494136',fillOpacity:1,interactive:false}).addTo(map);profilePreviewMaps.push(map);});}

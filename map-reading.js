@@ -1,0 +1,8 @@
+'use strict';
+function readingMapMatches(){
+ const query=$('#search').value.trim(),country=$('#country').value,family=$('#family').value,status=$('#status').value;
+ if(!query&&!country&&!family&&!status&&!tagFilter)return [];
+ return READING_LIVES.filter(p=>(region==='All'||p.region===region)&&(!country||p.country===country)&&(!family||(p.families||[]).includes(family))&&(!status||p.status===status)&&(!tagFilter||hasWitnessTag(p,tagFilter))&&(!$('#branch').value||(p.branchCodes||[]).includes($('#branch').value))&&witnessMatches(p,query)).sort((a,b)=>witnessSearchScore(b,query)-witnessSearchScore(a,query)||a.name.localeCompare(b.name));
+}
+function mapReadingExploreURL(){const u=new URL('index.html',location.href);u.searchParams.set('view','explore');for(const [key,value] of Object.entries({q:$('#search').value,country:$('#country').value,family:$('#family').value,status:$('#status').value,branch:$('#branch').value,region:region==='All'?'':region,tag:tagFilter}))if(value)u.searchParams.set(key,value);u.hash='discover';return u.pathname+u.search+u.hash;}
+function renderReadingMapMatches(){const el=$('#readingMapMatches');if(!el)return;const matches=readingMapMatches();el.hidden=!matches.length;el.innerHTML=matches.length?`<h2>Lives to read (${matches.length})</h2><p class="small-note">Their places are still being researched.</p>${matches.slice(0,20).map(p=>`<article><a href="index.html?story=${encodeURIComponent(p.id)}"><strong>${escapeHTML(p.name)}</strong><span>${escapeHTML([p.city,p.country].filter(Boolean).join(' · '))}</span></a></article>`).join('')}${matches.length>20?`<a href="${escapeHTML(mapReadingExploreURL())}">Explore all matching lives</a>`:''}`:'';}
