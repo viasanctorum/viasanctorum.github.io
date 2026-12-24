@@ -15,6 +15,73 @@ refreshSiteNavigation();window.addEventListener('reading-list-changed',refreshSi
  toggle.addEventListener('click',()=>{const open=header.classList.toggle('search-open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close search':'Open search');if(open)form.querySelector('input').focus();});
  header.insertBefore(form,tabs);header.insertBefore(toggle,form);
 })();
+/* Live results under the header search. While the reader types (from 2 characters, 150 ms after the last key) the best name, alias and place matches appear in a short list; the full-text search of every life stays on the results page ("See all results", or Enter with nothing highlighted). Multilingual names ("Franz von Assisi") go through searchWordGroups when search-words.js is loaded. */
+(function(){
+ const form=document.querySelector('.site-header .site-search'),input=form&&form.querySelector('input');if(!form||!input||form.querySelector('.site-suggest'))return;
+ const keep=u=>(window.vsKeep||String)(u),onMap=/(?:^|\/)(?:map|atlas)\.html$/i.test(location.pathname),MAX=8;
+ const fold=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’']/g,'').replace(/ł/g,'l').replace(/đ/g,'d').replace(/ß/g,'ss').replace(/ø/g,'o').replace(/æ/g,'ae').replace(/œ/g,'oe');
+ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const STOP=new Set(['von','vom','zu','der','die','das','de','di','da','do','dos','del','della','du','la','le','les','lo','el','los','las','van','y','e','et','und','en','the','of','and','a']);
+ const TITLES=new Set(['saint','st','sts','saints','blessed','bl','venerable','ven','servant','san','santa','santo','sankt','sainte','beato','beata','beati','sao','santa','pope']);
+ let index=null;
+ function buildIndex(){
+  const lists=[typeof PLACES!=='undefined'?PLACES:[],typeof SACRED_SITES!=='undefined'?SACRED_SITES:[],typeof READING_LIVES!=='undefined'?READING_LIVES:[],typeof CELEBRATIONS!=='undefined'?CELEBRATIONS:[]],seen=new Set(),out=[];
+  for(const list of lists)for(const p of list){if(!p||!p.id||!p.name||seen.has(p.id))continue;seen.add(p.id);const d=p.discovery||{};
+   const accounts=(p.habigAccount?1:0)+(p.leonAccounts||[]).length+(p.barthDevotions||[]).length+(p.dominicanShortLives?1:0)+(p.jesuitAccounts||[]).length;
+   const weight=({Saint:4,Blessed:3,Venerable:2}[p.status]||1)+(/General Roman/i.test(p.calendar||'')?4:0)+(p.life||p.lifeFrom?2:0)+(p.witnessStory?1:0)+Math.min(3,accounts)+(p.lat!=null?1:0);
+   out.push({p,name:fold(p.name),names:fold([p.name,...(p.personAliases||[]),...(d.nameSearchAliases||[])].join(' | ')),place:fold([p.site,p.local,p.city,p.country,p.area,...(p.locationAliases||[])].filter(Boolean).join(' | ')),status:fold(p.status),weight});}
+  return out;}
+ function groupsFor(q){let g=typeof searchWordGroups==='function'?searchWordGroups(q):fold(q).replace(/[.,;:!?()"“”«»„·・]/g,' ').split(/\s+/).filter(w=>w).map(w=>[w]);
+  if(typeof searchWordGroups!=='function'&&g.length>1)g=g.filter(x=>!STOP.has(x[0]));
+  g=g.map(x=>[...new Set(x.map(fold).filter(Boolean))]).filter(x=>x.length);
+  const titles=g.filter(x=>x.some(t=>TITLES.has(t.replace(/\.$/,'')))),rest=g.filter(x=>!titles.includes(x));
+  return rest.length?{rest,titles}:{rest:titles,titles:[]};}
+ function hit(text,t){const i=text.indexOf(t);if(i<0)return 0;if(i===0)return 3;return /[a-z0-9]/.test(text[i-1])?(text.includes(' '+t)||text.includes('-'+t)||text.includes('('+t)?2:1):2;}
+ function search(q){index=index||buildIndex();const {rest,titles}=groupsFor(q),typed=fold(q).replace(/[.,;:!?()"“”«»„·・]/g,' ').split(/\s+/).filter(w=>w&&(!titles.length||!TITLES.has(w))).join(' '),phrases=[...new Set([typed,rest.map(g=>g[1]||g[0]).join(' ')])].filter(x=>x.length>2);const scored=[];
+  for(const e of index){let score=0,ok=true;
+   for(const g of rest){let best=0;for(const t of g){const n=hit(e.names,t);if(n){best=Math.max(best,(n===3?30:n===2?20:8)+(e.name.includes(t)?6:0));continue;}const pl=hit(e.place,t);if(pl)best=Math.max(best,pl>=2?5:2);}if(!best){ok=false;break;}score+=best;}
+   if(!ok)continue;
+   for(const g of titles){if(g.some(t=>e.status.includes(t)||/^(st|sts|san|santa|santo|sankt|sainte|sao)$/.test(t)&&e.status==='saint'||/^(bl|beato|beata|beati)$/.test(t)&&e.status==='blessed'))score+=4;else if(!rest.length){ok=false;break;}}
+   if(!ok||(!rest.length&&!titles.length))continue;
+   for(const ph of phrases){if(e.names.includes(ph)){score+=e.name.startsWith(ph)?40:20;if(e.name===ph)score+=40;break;}}
+   scored.push([score+e.weight,e]);}
+  scored.sort((a,b)=>b[0]-a[0]||a[1].p.name.length-b[1].p.name.length||a[1].p.name.localeCompare(b[1].p.name));
+  return {total:scored.length,items:scored.slice(0,MAX).map(x=>x[1]),terms:rest.flat()};}
+ // Bold the part of the written name that matched, keeping accents as written.
+ function marked(name,terms){const chars=[...name],map=[];let f='';chars.forEach((c,i)=>{const x=fold(c);for(let k=0;k<x.length;k++)map.push(i);f+=x;});
+  let s=-1,len=0;for(const t of terms.slice().sort((a,b)=>b.length-a.length)){const i=f.indexOf(t);if(i>=0&&(s<0||i<s)){s=i;len=t.length;}}
+  if(s<0)return esc(name);const a=map[s],b=map[s+len-1]+1;return esc(chars.slice(0,a).join(''))+'<mark>'+esc(chars.slice(a,b).join(''))+'</mark>'+esc(chars.slice(b).join(''));}
+ const allHref=q=>keep(onMap?'map.html?q='+encodeURIComponent(q):'index.html?view=explore&q='+encodeURIComponent(q)+'#discover');
+ const list=document.createElement('div');list.className='site-suggest';list.id='siteSuggest';list.setAttribute('role','listbox');list.setAttribute('aria-label','Suggestions');list.hidden=true;
+ const live=document.createElement('span');live.className='sr-only';live.setAttribute('role','status');live.setAttribute('aria-live','polite');
+ form.append(list,live);
+ input.setAttribute('role','combobox');input.setAttribute('aria-autocomplete','list');input.setAttribute('aria-controls','siteSuggest');input.setAttribute('aria-expanded','false');
+ let active=-1,timer=0,lastQ='';
+ const options=()=>[...list.querySelectorAll('[role=option]')];
+ function setActive(i){const o=options();active=o.length?(i+o.length)%o.length:-1;o.forEach((el,k)=>el.setAttribute('aria-selected',String(k===active)));if(active>=0){input.setAttribute('aria-activedescendant',o[active].id);o[active].scrollIntoView({block:'nearest'});}else input.removeAttribute('aria-activedescendant');}
+ function close(){list.hidden=true;active=-1;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');form.classList.remove('suggest-open');}
+ function render(){const q=input.value.trim();lastQ=q;if(q.length<2){close();live.textContent='';return;}
+  const t0=performance.now(),r=search(q);window.vsSuggestMs=performance.now()-t0;
+  list.innerHTML=r.items.map((e,i)=>{const p=e.p,place=p.entityKind==='celebration'?'':[p.city,p.country].filter(Boolean).filter((x,k,a)=>a.indexOf(x)===k).join(', ');
+   return '<a role="option" aria-selected="false" tabindex="-1" class="site-suggest-item" id="siteSuggest-'+i+'" href="'+esc(keep('index.html?story='+encodeURIComponent(p.id)))+'"><span class="site-suggest-line"><span class="site-suggest-name notranslate" translate="no">'+marked(p.name,r.terms)+'</span>'+(p.years?'<span class="site-suggest-years">'+esc(p.years)+'</span>':'')+'</span><span class="site-suggest-meta">'+(p.status?'<span class="site-suggest-status">'+esc(p.status)+'</span>':'')+(p.status&&place?' · ':'')+esc(place)+'</span></a>';}).join('')
+   +(r.items.length?'':'<p class="site-suggest-empty">No names or places match. The full search also reads every life.</p>')
+   +'<a role="option" aria-selected="false" tabindex="-1" class="site-suggest-item site-suggest-all" id="siteSuggest-all" href="'+esc(allHref(q))+'">'+(onMap?'Search the map for':'See all results for')+' “<span class="notranslate" translate="no">'+esc(q)+'</span>”</a>';
+  list.hidden=false;form.classList.add('suggest-open');input.setAttribute('aria-expanded','true');active=-1;input.removeAttribute('aria-activedescendant');
+  live.textContent=r.items.length?(r.total>MAX?MAX+' of '+r.total:r.total)+' suggestions':'No suggestions';}
+ input.addEventListener('input',()=>{clearTimeout(timer);if(input.value.trim().length<2){close();return;}timer=setTimeout(render,150);});
+ const warm=()=>{if(!index){const t0=performance.now();index=buildIndex();window.vsSuggestIndexMs=performance.now()-t0;}};
+ input.addEventListener('focus',()=>{warm();if(input.value.trim().length>=2&&list.hidden)render();});
+ if(window.requestIdleCallback)requestIdleCallback(warm,{timeout:4000});
+ input.addEventListener('keydown',e=>{
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(list.hidden||input.value.trim()!==lastQ){clearTimeout(timer);render();}if(list.hidden)return;setActive(active<0?(e.key==='ArrowDown'?0:-1):active+(e.key==='ArrowDown'?1:-1));}
+  else if(e.key==='Enter'){const o=options()[active];if(!list.hidden&&o){e.preventDefault();close();location.href=o.href;}}
+  else if(e.key==='Escape'){if(!list.hidden){e.preventDefault();e.stopPropagation();close();}}});
+ list.addEventListener('mousedown',e=>e.preventDefault()); // keep focus in the box while clicking a result
+ list.addEventListener('click',()=>setTimeout(close,0));
+ document.addEventListener('pointerdown',e=>{if(!form.contains(e.target))close();});
+ form.addEventListener('focusout',e=>{if(!e.relatedTarget||!form.contains(e.relatedTarget))setTimeout(()=>{if(!form.contains(document.activeElement))close();},120);});
+ form.addEventListener('submit',close);
+})();
 
 /* Reading in another language. The site stays in English; a reader may open Google Translate's translated copy of the page (translate.goog). The reader's own browser language (not their location) decides which language is offered; the choice is remembered on this device. */
 (function(){
