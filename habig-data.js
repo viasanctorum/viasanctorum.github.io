@@ -14687,11 +14687,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-pacific-san-severino"
       ],
+      "readingIds": [],
       "currentStatus": "Saint",
       "currentStatusReview": "Independent Church/order source reviewed2026-12-13",
       "calendarReview": "Scoped Franciscan ordo checked",
@@ -14745,7 +14745,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": true,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-charles-blois",
@@ -14947,11 +14947,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-john-dukla"
       ],
+      "readingIds": [],
       "currentStatus": "Saint",
       "currentStatusReview": "Independent Church/order source reviewed2026-12-13",
       "calendarReview": "Scoped Franciscan ordo checked",
@@ -15008,7 +15008,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": true,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-bernardin-feltre",
@@ -32385,11 +32385,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "First Order"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-causes-luis-amigo-ferrer"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -32407,7 +32407,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-anthony-mary-vauro",
@@ -48588,8 +48588,8 @@ const HABIG_CATALOGUE={
   "summary": {
     "indexEntries": 1040,
     "eligibleLeads": 1038,
-    "mappedEntries": 193,
-    "readingEntries": 273,
+    "mappedEntries": 196,
+    "readingEntries": 270,
     "unmatchedLeads": 572,
     "currentFranciscanCalendarCitations": 36
   }
