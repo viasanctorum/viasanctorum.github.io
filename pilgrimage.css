@@ -453,4 +453,4 @@ input,select{border-color:#d4cab9}
 .about-book-list .book-title{line-height:1.3}
 .about-book-list .book-byline{margin:4px 0 2px;line-height:1.35;font-size:.88em}
 .about-book-list .book-summary{margin:2px 0 0;line-height:1.4;font-size:.88em}
-.about-book-groups{display:block!important;columns:2 240px;column-gap:40px}.about-book-group{break-inside:auto;margin-bottom:22px}.about-book-group h4{break-after:avoid}.about-book-list li{break-inside:avoid;page-break-inside:avoid}.book-publisher{font-size:.85em;white-space:nowrap;margin-left:.25em}.book-copyright-note{font-size:.92rem;line-height:1.6;max-width:68ch;margin:1.2rem 0 .6rem;padding:.9rem 1rem;border-left:3px solid #c8b48e;background:rgba(156,120,64,.07)}
+.about-book-groups{display:block!important;columns:2 240px;column-gap:40px}.about-book-group{break-inside:auto;margin-bottom:22px}.about-book-group h4{break-after:avoid}.about-book-list li{break-inside:avoid;page-break-inside:avoid}.book-publisher{font-size:.85em;white-space:nowrap;margin-left:.25em}.book-copyright-note{font-size:.9rem;line-height:1.6;max-width:68ch;margin:1.2rem 0 .6rem;opacity:.85}
