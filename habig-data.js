@@ -11124,11 +11124,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-next-oddino-barotti"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -11146,7 +11146,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-lawrence-brindisi",
@@ -19102,10 +19102,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-pietro-pettinaio"
+      ],
       "readingIds": [
-        "reading-pietro-pettinaio",
         "reading-habig-thomas-tolentino-companions"
       ],
       "currentStatus": "Blessed",
@@ -19126,7 +19127,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-innocent-chiusa",
@@ -48587,8 +48588,8 @@ const HABIG_CATALOGUE={
   "summary": {
     "indexEntries": 1040,
     "eligibleLeads": 1038,
-    "mappedEntries": 191,
-    "readingEntries": 275,
+    "mappedEntries": 193,
+    "readingEntries": 273,
     "unmatchedLeads": 572,
     "currentFranciscanCalendarCitations": 36
   }

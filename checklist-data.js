@@ -6590,18 +6590,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=35"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-pietro-pettinaio"
       ],
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
       "currentStatuses": [
         "Blessed"
       ],
       "statusReviewed": true,
       "affiliationReviewed": true,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-285",
@@ -6663,18 +6663,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=35"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-pietro-pettinaio"
       ],
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
       "currentStatuses": [
         "Blessed"
       ],
       "statusReviewed": true,
       "affiliationReviewed": true,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-288",
@@ -7600,6 +7600,28 @@ const OFS_CATALOGUE={
       "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
     },
     {
+      "id": "supplement-reading-habig-next-oddino-barotti",
+      "name": "Oddino Barotti",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Diocese of Cuneo–Fossano — ad limina report, January 2024, p. 26",
+        "https://www.diocesicuneofossano.it/wp-content/uploads/sites/10/2024/01/Relazione_visita_ad_limina_Cuneo-Fossano.pdf"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-next-oddino-barotti"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
       "id": "candidate-charles-of-austria",
       "name": "Charles of Austria",
       "catalogueLabel": "Supplement",
@@ -7743,9 +7765,9 @@ const OFS_CATALOGUE={
   "summary": {
     "catalogueEntries": 305,
     "secularLeads": 73,
-    "mappedEntries": 146,
-    "readingEntries": 60,
+    "mappedEntries": 149,
+    "readingEntries": 58,
     "partialEntries": 1,
-    "supplements": 30
+    "supplements": 31
   }
 };
