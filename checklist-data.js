@@ -4135,13 +4135,17 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=7"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "reviewNote": "Catalogue lead only: current status, affiliation and burial require independent review.",
-      "readingIds": [],
-      "currentStatuses": [],
-      "statusReviewed": false,
-      "affiliationReviewed": false,
+      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
+      "readingIds": [
+        "reading-palmier-francis-zirano"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
       "locationReviewed": false
     },
     {
@@ -4394,16 +4398,20 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=5"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-palmier-giles-of-laurenzana"
+      ],
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
       "readingIds": [
         "reading-habig-giles-lorenzana"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
-      "affiliationReviewed": false,
-      "locationReviewed": false
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-188",
@@ -4919,14 +4927,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=10"
       ],
-      "state": "Not reviewed",
-      "mappedIds": [],
-      "reviewNote": "Catalogue lead only: current status, affiliation and burial require independent review.",
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-palmier-jeremiah-of-wallachia"
+      ],
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
       "readingIds": [],
-      "currentStatuses": [],
-      "statusReviewed": false,
-      "affiliationReviewed": false,
-      "locationReviewed": false
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-211",
@@ -5220,11 +5232,12 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=31"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-butler-ursulines-valenciennes"
+      ],
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
       "readingIds": [
-        "reading-butler-ursulines-valenciennes",
         "reading-habig-josephine-leroux"
       ],
       "currentStatuses": [
@@ -5232,7 +5245,7 @@ const OFS_CATALOGUE={
       ],
       "statusReviewed": true,
       "affiliationReviewed": true,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-224",
@@ -7644,6 +7657,28 @@ const OFS_CATALOGUE={
       "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
     },
     {
+      "id": "supplement-reading-palmier-elizabeth-homodei",
+      "name": "Elizabeth Homodei",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Le Palmier séraphique, vol. 2 (1870s), p. 28",
+        "https://openlibrary.org/works/OL15881386W"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-palmier-elizabeth-homodei"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
       "id": "supplement-reading-butler-salome-cracow",
       "name": "Salome of Cracow",
       "catalogueLabel": "Supplement",
@@ -7809,9 +7844,9 @@ const OFS_CATALOGUE={
   "summary": {
     "catalogueEntries": 305,
     "secularLeads": 73,
-    "mappedEntries": 155,
-    "readingEntries": 54,
+    "mappedEntries": 159,
+    "readingEntries": 53,
     "partialEntries": 1,
-    "supplements": 33
+    "supplements": 34
   }
 };

@@ -12127,11 +12127,11 @@ const HABIG_CATALOGUE={
         "Second Order",
         "Virgin"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-mary-agreda"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -12143,11 +12143,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Venerable"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-frederic-janssoone",
@@ -16252,10 +16254,11 @@ const HABIG_CATALOGUE={
         "Martyr",
         "Virgin"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-butler-ursulines-valenciennes"
+      ],
       "readingIds": [
-        "reading-butler-ursulines-valenciennes",
         "reading-habig-josephine-leroux"
       ],
       "currentStatus": null,
@@ -16278,7 +16281,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-peter-alcantara",
@@ -29879,9 +29882,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "First Order"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-lawrence-of-revello"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -29895,7 +29900,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -30732,8 +30737,10 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "First Order"
       ],
-      "state": "Not reviewed",
-      "mappedIds": [],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-palmier-anthony-pagani"
+      ],
       "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
@@ -30746,11 +30753,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
-      "affiliationReviewed": false,
+      "currentStatuses": [
+        "Venerable"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-paschal-mary",
@@ -33911,9 +33920,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "First Order"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-nicholas-molinari"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -33925,9 +33936,11 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
-      "affiliationReviewed": false,
+      "currentStatuses": [
+        "Venerable"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -47114,9 +47127,11 @@ const HABIG_CATALOGUE={
         }
       ],
       "historicalTags": [],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-benvenuta-of-ancona"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -47130,7 +47145,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -47753,9 +47768,11 @@ const HABIG_CATALOGUE={
         }
       ],
       "historicalTags": [],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-peter-of-guarda"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -47769,7 +47786,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -48200,9 +48217,11 @@ const HABIG_CATALOGUE={
         }
       ],
       "historicalTags": [],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-jerome-of-ancona"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -48216,7 +48235,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -48589,9 +48608,9 @@ const HABIG_CATALOGUE={
   "summary": {
     "indexEntries": 1040,
     "eligibleLeads": 1038,
-    "mappedEntries": 210,
-    "readingEntries": 256,
-    "unmatchedLeads": 572,
+    "mappedEntries": 213,
+    "readingEntries": 259,
+    "unmatchedLeads": 566,
     "currentFranciscanCalendarCitations": 36
   }
 };
