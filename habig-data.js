@@ -2032,7 +2032,7 @@ const HABIG_CATALOGUE={
         "Saint"
       ],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": true
     },
@@ -2091,7 +2091,7 @@ const HABIG_CATALOGUE={
         "Saint"
       ],
       "statusReviewed": true,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": true
     },

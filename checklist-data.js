@@ -515,7 +515,7 @@ const OFS_CATALOGUE={
         "Saint"
       ],
       "statusReviewed": true,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "locationReviewed": true
     },
     {
@@ -7512,6 +7512,28 @@ const OFS_CATALOGUE={
       "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
     },
     {
+      "id": "supplement-reading-butler-james-oldi",
+      "name": "James Oldi",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Butler’s Lives of the Saints, ed. Thurston and Attwater (1956), vol. 2, pp. 123–124",
+        "https://openlibrary.org/books/OL6197209M/Lives_of_the_saints"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-butler-james-oldi"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
       "id": "supplement-reading-habig-frances-xavier-cabrini",
       "name": "Frances Xavier Cabrini",
       "catalogueLabel": "Supplement",
@@ -7611,6 +7633,28 @@ const OFS_CATALOGUE={
       "state": "Mapped",
       "mappedIds": [
         "reading-habig-next-oddino-barotti"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-butler-salome-cracow",
+      "name": "Salome of Cracow",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "GCatholic · Roman Martyrology 2004, November 11–20",
+        "https://gcatholic.org/saints/data/martyrology2004-11b.htm"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-butler-salome-cracow"
       ],
       "currentStatuses": [
         "Blessed"
@@ -7765,9 +7809,9 @@ const OFS_CATALOGUE={
   "summary": {
     "catalogueEntries": 305,
     "secularLeads": 73,
-    "mappedEntries": 153,
+    "mappedEntries": 155,
     "readingEntries": 54,
     "partialEntries": 1,
-    "supplements": 31
+    "supplements": 33
   }
 };

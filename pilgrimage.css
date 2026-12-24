@@ -293,6 +293,7 @@ input,select{border-color:#d4cab9}
 .witness-tags a[data-tag-kind=affiliation],.witness-tags a[data-tag-kind=tradition]{background:#f3ecf1;border-color:#d9c8d4;color:#653f60}
 .witness-tags a[data-tag-kind=patronage]{background:#f6eedb;border-color:#e0cd9f;color:#77571a}
 .witness-tags a[data-tag-kind=place]{background:#f3ece3;border-color:#dccab4;color:#6b4c30}
+.tag-browser-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}.tag-browser-tabs button{font:inherit;font-size:14px;padding:9px 14px;border:1px solid #d9c8d4;border-radius:8px;color:#653f60;background:transparent;cursor:pointer}.tag-browser-tabs button[aria-pressed=true]{color:#fff;background:#653f60;border-color:#653f60}.family-browser-tags{gap:10px}.family-browser-tags a{max-width:100%;overflow-wrap:anywhere}.witness-tags a small{margin-left:4px;opacity:.8}.active-family{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap}.active-family>a{color:#653f60}.live-tag-label{min-width:80px}#liveFamilyRow .live-tag-label{font-size:14px}#tagBrowserFamilies[hidden],#tagBrowserGroups[hidden],#liveFamilyRow[hidden]{display:none}
 
 /* Compact day header and consistent library controls. */
 #todayCalendar.calendar-header{padding:20px 0 18px;margin-bottom:24px}
@@ -407,3 +408,5 @@ input,select{border-color:#d4cab9}
 }
 
 .about-book-group[data-book-group="church"]{grid-column:1/-1}
+
+@media(max-width:600px){#liveFamilyRow{flex-direction:column;gap:7px}#liveFamilyRow .witness-tags{width:100%}.family-browser-tags{max-height:440px;overflow:auto;overscroll-behavior:contain}}
