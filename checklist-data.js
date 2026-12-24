@@ -7703,6 +7703,28 @@ const OFS_CATALOGUE={
       "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
     },
     {
+      "id": "supplement-reading-palmier-pilingotto-of-urbino",
+      "name": "Pilingotto of Urbino",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Le Palmier séraphique, vol. 6 (1870s), p. 4",
+        "https://openlibrary.org/works/OL15881386W"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-palmier-pilingotto-of-urbino"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
       "id": "supplement-reading-butler-salome-cracow",
       "name": "Salome of Cracow",
       "catalogueLabel": "Supplement",
@@ -7868,9 +7890,9 @@ const OFS_CATALOGUE={
   "summary": {
     "catalogueEntries": 305,
     "secularLeads": 73,
-    "mappedEntries": 160,
+    "mappedEntries": 161,
     "readingEntries": 55,
     "partialEntries": 1,
-    "supplements": 35
+    "supplements": 36
   }
 };
