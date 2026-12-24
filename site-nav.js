@@ -10,7 +10,7 @@ refreshSiteNavigation();window.addEventListener('reading-list-changed',refreshSi
  const form=document.createElement('form');form.className='site-search';form.setAttribute('role','search');
  form.innerHTML='<label class="sr-only" for="siteSearchInput">Search saints, places and themes</label><input id="siteSearchInput" type="search" name="q" autocomplete="off" placeholder="'+(onMap?'Search places on the map':'Search saints, places, themes')+'"><button type="submit" aria-label="Search">'+icon+'</button>';
  const params=new URLSearchParams(location.search);if(params.get('q'))form.querySelector('input').value=params.get('q');
- form.addEventListener('submit',ev=>{ev.preventDefault();const q=form.querySelector('input').value.trim();if(!q)return;location.href=onMap?'map.html?q='+encodeURIComponent(q):'index.html?view=explore&q='+encodeURIComponent(q)+'#discover';});
+ form.addEventListener('submit',ev=>{ev.preventDefault();const q=form.querySelector('input').value.trim();if(!q)return;location.href=(window.vsKeep||String)(onMap?'map.html?q='+encodeURIComponent(q):'index.html?view=explore&q='+encodeURIComponent(q)+'#discover');});
  const toggle=document.createElement('button');toggle.type='button';toggle.className='site-search-toggle';toggle.setAttribute('aria-label','Open search');toggle.setAttribute('aria-expanded','false');toggle.innerHTML=icon;
  toggle.addEventListener('click',()=>{const open=header.classList.toggle('search-open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close search':'Open search');if(open)form.querySelector('input').focus();});
  header.insertBefore(form,tabs);header.insertBefore(toggle,form);
@@ -48,7 +48,7 @@ refreshSiteNavigation();window.addEventListener('reading-list-changed',refreshSi
   u.searchParams.set('_x_tr_sl','en');u.searchParams.set('_x_tr_tl',code);u.searchParams.set('_x_tr_hl',code);u.searchParams.set('_x_tr_pto','wapp');location.href=u.href;}
  // Language selector after About: a compact code that opens a short list.
  const globe='<svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
- const wrap=document.createElement('div');wrap.className='site-lang';
+ const wrap=document.createElement('div');wrap.className='site-lang notranslate';wrap.setAttribute('translate','no');
  const label=(current&&current!=='en'?current.split('-')[0]:'EN').toUpperCase();
  wrap.innerHTML='<button type="button" class="site-lang-button" aria-haspopup="true" aria-expanded="false" aria-label="Language">'+globe+'<span>'+label+'</span></button><ul class="site-lang-menu" hidden>'+['<li><button type="button" data-lang="en"'+(current==='en'?' aria-current="true"':'')+'>English</button></li>'].concat(Object.entries(L).map(([k,v])=>'<li><button type="button" data-lang="'+k+'"'+(current===k?' aria-current="true"':'')+'>'+v[0]+'</button></li>')).join('')+'<li class="site-lang-note">Other languages: machine translation by Google</li></ul>';
  tabs.after(wrap);
