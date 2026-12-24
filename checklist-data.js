@@ -4047,13 +4047,15 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=20"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "reviewNote": "Catalogue lead only: current status, affiliation and burial require independent review.",
-      "readingIds": [],
+      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
+      "readingIds": [
+        "reading-palmier-florida-cevoli"
+      ],
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "locationReviewed": false
     },
     {
@@ -5466,13 +5468,15 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=20"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "reviewNote": "Catalogue lead only: current status, affiliation and burial require independent review.",
-      "readingIds": [],
+      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
+      "readingIds": [
+        "reading-palmier-florida-cevoli"
+      ],
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "locationReviewed": false
     },
     {
@@ -7677,6 +7681,28 @@ const OFS_CATALOGUE={
       "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
     },
     {
+      "id": "supplement-reading-palmier-joan-of-the-cross-juana-de-la-cruz",
+      "name": "Joan of the Cross (Juana de la Cruz)",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Le Palmier séraphique, vol. 5 (1870s), p. 32",
+        "https://openlibrary.org/works/OL15881386W"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-palmier-joan-of-the-cross-juana-de-la-cruz"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
       "id": "supplement-reading-butler-salome-cracow",
       "name": "Salome of Cracow",
       "catalogueLabel": "Supplement",
@@ -7842,9 +7868,9 @@ const OFS_CATALOGUE={
   "summary": {
     "catalogueEntries": 305,
     "secularLeads": 73,
-    "mappedEntries": 159,
-    "readingEntries": 53,
+    "mappedEntries": 160,
+    "readingEntries": 55,
     "partialEntries": 1,
-    "supplements": 34
+    "supplements": 35
   }
 };
