@@ -2491,11 +2491,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Widow"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-joan-france"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -2516,7 +2516,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-veridiana-attavanti",
@@ -10403,11 +10403,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Martyr"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-emmanuel-ruiz-companions"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -10425,7 +10425,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-gregory-grassi-companions",
@@ -48588,8 +48588,8 @@ const HABIG_CATALOGUE={
   "summary": {
     "indexEntries": 1040,
     "eligibleLeads": 1038,
-    "mappedEntries": 200,
-    "readingEntries": 266,
+    "mappedEntries": 202,
+    "readingEntries": 264,
     "unmatchedLeads": 572,
     "currentFranciscanCalendarCitations": 36
   }
