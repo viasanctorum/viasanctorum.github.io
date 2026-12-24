@@ -15753,8 +15753,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Venerable"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
