@@ -7746,11 +7746,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-theophilus-corte"
       ],
+      "readingIds": [],
       "currentStatus": "Saint",
       "currentStatusReview": "Independent Church/order source reviewed2026-12-13",
       "calendarReview": "Scoped Franciscan ordo checked",
@@ -7797,7 +7797,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": true,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-bernardin-siena",
@@ -32172,11 +32172,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "First Order"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-causes-venantius-katarzyniec"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -32194,7 +32194,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-dominic-loverne-canicactineo",
@@ -48588,8 +48588,8 @@ const HABIG_CATALOGUE={
   "summary": {
     "indexEntries": 1040,
     "eligibleLeads": 1038,
-    "mappedEntries": 196,
-    "readingEntries": 270,
+    "mappedEntries": 198,
+    "readingEntries": 268,
     "unmatchedLeads": 572,
     "currentFranciscanCalendarCitations": 36
   }

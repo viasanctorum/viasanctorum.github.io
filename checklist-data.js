@@ -2587,18 +2587,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=17"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-theophilus-corte"
       ],
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
       "currentStatuses": [
         "Saint"
       ],
       "statusReviewed": true,
       "affiliationReviewed": true,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-110",
@@ -7765,8 +7765,8 @@ const OFS_CATALOGUE={
   "summary": {
     "catalogueEntries": 305,
     "secularLeads": 73,
-    "mappedEntries": 150,
-    "readingEntries": 57,
+    "mappedEntries": 151,
+    "readingEntries": 56,
     "partialEntries": 1,
     "supplements": 31
   }
