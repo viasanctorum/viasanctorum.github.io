@@ -7,12 +7,12 @@ let mapClusters=null,areaFilter=null;
 const townLevel=p=>{const x=p?.precision||'';return /^(Town|Village|Area|City)\b/i.test(x)||/marker at (town|village|city) coordinates/i.test(x);};
 let townHiddenCount=0;
 /* Pin categories the visitor can show or hide: tombs and relics kept today, martyrdom sites, and historic burials whose tomb no longer survives or is only recorded. */
-const PIN_KINDS=['tomb','martyr','historic'];
-const pinKind=p=>{const t=p?.type||'',x=p?.precision||'';if(t==='Historic burial site'||/destroyed|site of (?:the )?(?:former|lost|original)|former (?:tomb|grave|burial)|historic burial/i.test(x))return 'historic';if(t==='Martyrdom site')return 'martyr';if(t==='Tomb'||t==='Relics')return 'tomb';return '';};
-let pinKindsShown=(()=>{try{const v=JSON.parse(localStorage.getItem('via-sanctorum-pin-kinds')||'null');if(Array.isArray(v))return new Set(v.filter(k=>PIN_KINDS.includes(k)));}catch{}return new Set(PIN_KINDS);})();
-function pinKindAllowed(p){if(!Number.isFinite(p?.lat))return true;const k=pinKind(p);return !k||pinKindsShown.has(k);}
+const PIN_KINDS=['tomb','martyr','historic','other'];
+const pinKind=p=>{const t=p?.type||'',x=p?.precision||'';if(t==='Historic burial site'||/destroyed|site of (?:the )?(?:former|lost|original)|former (?:tomb|grave|burial)|historic burial/i.test(x))return 'historic';if(t==='Martyrdom site')return 'martyr';if(t==='Tomb'||t==='Relics')return 'tomb';return 'other';};
+let pinKindsShown=(()=>{try{const v=JSON.parse(localStorage.getItem('via-sanctorum-pin-kinds')||'null');if(Array.isArray(v)){const s=new Set(v.filter(k=>PIN_KINDS.includes(k)));if(!v.includes('other')&&!localStorage.getItem('via-sanctorum-pin-kinds-v2'))s.add('other');return s;}}catch{}return new Set(PIN_KINDS);})();
+function pinKindAllowed(p){if(!Number.isFinite(p?.lat))return true;return pinKindsShown.has(pinKind(p));}
 function syncPinKindButtons(){document.querySelectorAll('[data-pin-kind]').forEach(b=>{const on=pinKindsShown.has(b.dataset.pinKind);b.setAttribute('aria-pressed',String(on));b.classList.toggle('off',!on);});}
-function togglePinKind(k){if(pinKindsShown.has(k))pinKindsShown.delete(k);else pinKindsShown.add(k);try{localStorage.setItem('via-sanctorum-pin-kinds',JSON.stringify([...pinKindsShown]));}catch{}syncPinKindButtons();if(typeof applyFilters==='function')applyFilters(false);}
+function togglePinKind(k){if(pinKindsShown.has(k))pinKindsShown.delete(k);else pinKindsShown.add(k);try{localStorage.setItem('via-sanctorum-pin-kinds',JSON.stringify([...pinKindsShown]));localStorage.setItem('via-sanctorum-pin-kinds-v2','1');}catch{}syncPinKindButtons();if(typeof applyFilters==='function')applyFilters(false);}
 if(typeof document!=='undefined'&&typeof document.addEventListener==='function'){document.addEventListener('click',ev=>{const b=ev.target.closest?.('[data-pin-kind]');if(b){ev.preventDefault();togglePinKind(b.dataset.pinKind);}});document.addEventListener('DOMContentLoaded',syncPinKindButtons);}
 let showTownPins=(()=>{try{return localStorage.getItem('via-sanctorum-town-pins')==='1';}catch{return false;}})();
 function setTownPins(on){showTownPins=!!on;try{localStorage.setItem('via-sanctorum-town-pins',showTownPins?'1':'0');}catch{}if($('#mapTownPins'))$('#mapTownPins').checked=showTownPins;}

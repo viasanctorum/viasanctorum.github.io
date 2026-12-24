@@ -441,3 +441,16 @@ input,select{border-color:#d4cab9}
 @media (prefers-reduced-motion:reduce){.share-disc{transition:none}.share-icon:hover .share-disc{transform:none}}
 .divine-name{font-variant:small-caps;letter-spacing:.03em}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.legend-dot.other{background:transparent;border:1.5px solid currentColor;box-sizing:border-box}
+/* Book list: groups flow into as many columns as the width allows, so the list stays short. */
+.about-book-groups{display:block!important;columns:3 250px;column-gap:34px}
+.about-book-group{break-inside:avoid;-webkit-column-break-inside:avoid;margin:0 0 22px;display:inline-block;width:100%}
+.about-book-list li{margin-bottom:12px}
+.about-book-list .book-summary{font-size:.9em;line-height:1.45}
+.about-book-group{display:block;break-inside:auto;-webkit-column-break-inside:auto;margin:0 0 14px}
+.about-book-group h4{break-after:avoid;-webkit-column-break-after:avoid;margin-top:0}
+.about-book-list li{break-inside:avoid;-webkit-column-break-inside:avoid;margin:0 0 10px;padding-top:10px}
+.about-book-list .book-title{line-height:1.3}
+.about-book-list .book-byline{margin:4px 0 2px;line-height:1.35;font-size:.88em}
+.about-book-list .book-summary{margin:2px 0 0;line-height:1.4;font-size:.88em}
+.about-book-groups{display:block!important;columns:2 240px;column-gap:40px}.about-book-group{break-inside:auto;margin-bottom:22px}.about-book-group h4{break-after:avoid}.about-book-list li{break-inside:avoid;page-break-inside:avoid}.book-publisher{font-size:.85em;white-space:nowrap;margin-left:.25em}.book-copyright-note{font-size:.92rem;line-height:1.6;max-width:68ch;margin:1.2rem 0 .6rem;padding:.9rem 1rem;border-left:3px solid #c8b48e;background:rgba(156,120,64,.07)}
