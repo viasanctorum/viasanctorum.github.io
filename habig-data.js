@@ -809,11 +809,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Religious brother"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-giles-lorenzana"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -825,11 +825,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-berard-companions",
@@ -19110,7 +19112,8 @@ const HABIG_CATALOGUE={
         "reading-pietro-pettinaio"
       ],
       "readingIds": [
-        "reading-habig-thomas-tolentino-companions"
+        "reading-habig-thomas-tolentino-companions",
+        "reading-palmier-peter-of-siena"
       ],
       "currentStatus": "Blessed",
       "currentStatusReview": "Existing reviewed corpus identity; historical label retained separately",
@@ -23513,9 +23516,11 @@ const HABIG_CATALOGUE={
         "Martyr",
         "Priest"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-francis-galvez"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -23529,7 +23534,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -24322,9 +24327,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Priest"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-peter-of-the-assumption"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -24338,7 +24345,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -24364,9 +24371,11 @@ const HABIG_CATALOGUE={
         "Martyr",
         "Priest"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-peter-soler"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -24380,7 +24389,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -26057,9 +26066,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Martyr"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-gabriel-of-saint-mary-magdalene-and-companions"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -26073,7 +26084,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -29507,9 +29518,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "First Order"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-john-gomez"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -29523,7 +29536,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -31358,9 +31371,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "First Order"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-thaddeus-of-tocco"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -31374,7 +31389,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -33383,9 +33398,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "First Order"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-joseph-of-carabantes"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -33399,7 +33416,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -33838,9 +33855,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "First Order"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-mark-of-aviano"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -33854,7 +33873,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -34991,9 +35010,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "Second Order"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-cecilia-nobili"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -35007,7 +35028,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -35286,7 +35307,8 @@ const HABIG_CATALOGUE={
       "state": "Reading profile",
       "mappedIds": [],
       "readingIds": [
-        "reading-barth-clare-bugni"
+        "reading-barth-clare-bugni",
+        "reading-palmier-clare-bugni"
       ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
@@ -35301,7 +35323,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -42974,7 +42996,8 @@ const HABIG_CATALOGUE={
       "state": "Reading profile",
       "mappedIds": [],
       "readingIds": [
-        "reading-barth-michael-of-the-angels"
+        "reading-barth-michael-of-the-angels",
+        "reading-palmier-michael-of-the-angels"
       ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
@@ -42989,7 +43012,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -46916,9 +46939,11 @@ const HABIG_CATALOGUE={
         }
       ],
       "historicalTags": [],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-agnes-peranda-and-clare-of-assisi-of-barcelona"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -46932,7 +46957,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -47089,9 +47114,11 @@ const HABIG_CATALOGUE={
         }
       ],
       "historicalTags": [],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-palmier-barbara-of-bavaria"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -47105,7 +47132,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": false,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -48608,9 +48635,9 @@ const HABIG_CATALOGUE={
   "summary": {
     "indexEntries": 1040,
     "eligibleLeads": 1038,
-    "mappedEntries": 213,
-    "readingEntries": 259,
-    "unmatchedLeads": 566,
+    "mappedEntries": 214,
+    "readingEntries": 269,
+    "unmatchedLeads": 555,
     "currentFranciscanCalendarCitations": 36
   }
 };

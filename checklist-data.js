@@ -4400,17 +4400,15 @@ const OFS_CATALOGUE={
       ],
       "state": "Mapped",
       "mappedIds": [
-        "reading-palmier-giles-of-laurenzana"
-      ],
-      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
-      "readingIds": [
         "reading-habig-giles-lorenzana"
       ],
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
       "currentStatuses": [
         "Blessed"
       ],
       "statusReviewed": true,
-      "affiliationReviewed": true,
+      "affiliationReviewed": false,
       "locationReviewed": true
     },
     {
