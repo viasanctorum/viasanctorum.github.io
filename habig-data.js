@@ -35307,8 +35307,7 @@ const HABIG_CATALOGUE={
       "state": "Reading profile",
       "mappedIds": [],
       "readingIds": [
-        "reading-barth-clare-bugni",
-        "reading-palmier-clare-bugni"
+        "reading-barth-clare-bugni"
       ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
@@ -35323,7 +35322,7 @@ const HABIG_CATALOGUE={
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [],
       "statusReviewed": false,
-      "affiliationReviewed": true,
+      "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
     },
