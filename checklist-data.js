@@ -6241,13 +6241,17 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=25"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "reviewNote": "Catalogue lead only: current status, affiliation and burial require independent review.",
-      "readingIds": [],
-      "currentStatuses": [],
-      "statusReviewed": false,
-      "affiliationReviewed": false,
+      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
+      "readingIds": [
+        "reading-108-polish-martyrs-ww2"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
       "locationReviewed": false
     },
     {
@@ -7891,7 +7895,7 @@ const OFS_CATALOGUE={
     "catalogueEntries": 305,
     "secularLeads": 73,
     "mappedEntries": 161,
-    "readingEntries": 55,
+    "readingEntries": 56,
     "partialEntries": 1,
     "supplements": 36
   }
