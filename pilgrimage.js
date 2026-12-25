@@ -183,14 +183,13 @@ home$('#saveOffline').onclick=keepOffline;home$('#downloadLibrary').onclick=()=>
 let oldOfflineDate=null;try{oldOfflineDate=localStorage.getItem('via-sanctorum-offline-date');}catch{}if(oldOfflineDate){home$('#offlineStatus').textContent='Library last saved on this device · '+oldOfflineDate+'. External source pages and live maps need a connection.';home$('#saveOffline').textContent='Refresh offline library';}
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 renderTagSuggestions();saveReading();
-/* The full life texts (lives-data-1.js and lives-data-2.js) load after the page is drawn (story-core.js, whenLifeTexts). Explore does not wait for them: its results
-   appear as soon as the records are here and are searched again, life texts included, when the lives arrive. Home, profiles, Saved and the
-   calendar are drawn once the lives are here, as before. */
+/* The full life texts (lives-data-1.js and lives-data-2.js) load after the page is drawn (story-core.js, whenLifeTexts). Only a profile opened directly waits for them.
+   Home, Explore, Saved, About and the calendar are drawn as soon as the records are here and drawn again, full lives included, when the lives arrive. */
 let livesReady=!(typeof lifeTextsPending==='function'&&lifeTextsPending());
 const whenLives=fn=>{if(livesReady)fn();else whenLifeTexts(fn);};
 if(livesReady){renderHomeView();warmWitnessSearch(HOME_RECORDS);}
 else{const first=new URLSearchParams(location.search),view=first.get('view');
- if(!first.get('story')&&(view==='explore'||!['saved','about','calendar'].includes(view)&&(first.has('tag')||first.has('family')))){renderHomeView();warmWitnessSearch(HOME_RECORDS);}else{currentView='';loadLifeTexts();}
+ if(!first.get('story')){renderHomeView();if(currentView==='explore')warmWitnessSearch(HOME_RECORDS);else loadLifeTexts();}else{currentView='';loadLifeTexts();}
  afterLifeTexts(()=>{livesReady=true;witnessSearchReset(HOME_RECORDS);storyResultMemo.clear();storyShownKey='';if(currentView==='explore'){warmWitnessSearch(HOME_RECORDS,()=>{if(currentView==='explore'&&home$('#storySearch').value.trim().length>=2){storyResultMemo.clear();storyShownKey='';renderStorySearch();}});}else{renderHomeView();warmWitnessSearch(HOME_RECORDS);}});}
 
 /* Share: the device's own share sheet where it exists (any installed app, Instagram and LINE included), then links to common networks, e-mail and a copyable address. Icons are inline (Simple Icons, CC0); no third-party scripts load and nothing is sent until the reader chooses. */
