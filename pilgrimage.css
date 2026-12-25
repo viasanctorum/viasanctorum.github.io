@@ -18,7 +18,7 @@
 /* readability */.story-card .card-thread{font-size:11px;letter-spacing:1.2px}.story-card .card-intro{font-size:15px;line-height:1.65;color:#5d564b}.story-card .card-place{font-size:13px}.small-note{font-size:14px}.pilgrim-footer{font-size:14px}.pilgrim-footer button{font-size:14px}.fact-row small,.profile-observance small,.fact-source{font-size:13px}.fact-row dt{font-size:14px}.account-description{font-size:14px}.witness-tags a,.virtue-words a,.search-invitations>a{font-size:14px}.date-choice{font-size:14px}.date-choice input{font-size:15px}.witness-prose{max-width:700px}.eyebrow{margin-bottom:10px}@media(max-width:700px){.witness-prose{font-size:19px;line-height:1.7}.story-card h3{font-size:24px}}
 .calendar-month{font:400 24px/1.3 var(--serif);margin:34px 0 6px;padding-bottom:8px;border-bottom:1px solid var(--line)}.calendar-badge{display:block;width:max-content;margin-top:6px;font:600 11px/1 var(--sans);letter-spacing:1px;text-transform:uppercase;background:var(--green);color:#fff;padding:5px 7px;border-radius:3px}.calendar-badge.soon{background:#eee9e1;color:var(--green)}.calendar-entry.is-today{background:#f5f0e8;border-radius:6px}.calendar-today-note{font-size:16px;margin:24px 0 0;padding:14px 16px;background:#f5f0e8;border-left:3px solid var(--gold);border-radius:3px}#calendarYear:disabled{opacity:.55}
 .calendar-weekday{display:block;font:13px/1.4 var(--sans);color:var(--muted);margin-top:3px}
-#calendarLibrary h1,#savedLibrary h1{font:400 clamp(34px,4.2vw,50px)/1.15 var(--serif);letter-spacing:-.5px}
+#calendarLibrary h1,#savedLibrary h1,#libraryAbout h1{font:400 clamp(34px,4.2vw,50px)/1.15 var(--serif);letter-spacing:-.5px}
 
 /* Habig 1979 account attached to an existing profile */
 .habig-account{margin:1.5rem 0;border:1px solid var(--line,#ddd3c5);border-radius:10px;background:var(--paper-soft,#fcf8f2);}
@@ -486,19 +486,22 @@ input,select{border-color:#d4cab9}
  #todayCalendar .day-entries-body{margin-top:10px}
  #todayCalendar .entries-collapsed .day-entries-body{display:none}
 }
-/* About: one centred reading column for all the prose, the book list wider beneath it, and a dated release log. */
-#libraryAbout{max-width:700px;margin-inline:auto}
-#libraryAbout>h1{font:400 46px/1.15 var(--serif);margin:0 0 26px}
+/* About: the same title and left edge as the other tabs, the prose in a readable column under it, the book list across the full width, and a dated release log. */
+#libraryAbout{max-width:none}
+#libraryAbout>h1{margin-top:0}
+#libraryAbout>:not(.about-books){max-width:700px}
+#libraryAbout>:has(>.about-books){max-width:none}
+#libraryAbout>blockquote.about-closing{margin-left:0;margin-right:0;padding:0 60px}
 #libraryAbout p,#libraryAbout .about-prose p{max-width:none;line-height:1.72}
-#libraryAbout>p{font-size:19px}
+#libraryAbout>p{font-size:18px}
 #libraryAbout .about-nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 0;margin:28px 0 6px;padding:12px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font:16px/1.4 var(--sans)}
 #libraryAbout .about-nav a{color:var(--ink);text-decoration:none;padding:4px 0}
 #libraryAbout .about-nav a:hover,#libraryAbout .about-nav a:focus-visible{color:var(--rubric);text-decoration:underline;text-underline-offset:3px}
 #libraryAbout .about-nav a:not(:last-child)::after{content:"";display:inline-block;width:1px;height:.95em;background:var(--rule);margin:0 13px;vertical-align:-2px}
 #libraryAbout .about-part{margin-top:58px;scroll-margin-top:90px}
 #libraryAbout .about-part>h3,#libraryAbout .about-books>h3{font:500 30px/1.2 var(--serif);margin:0 0 16px;color:var(--ink)}
-#libraryAbout .about-books{width:min(1040px,calc(100vw - 48px));margin:70px 0 30px calc(50% - min(520px,50vw - 24px));scroll-margin-top:90px}
-#libraryAbout .about-books>p{max-width:700px;margin-left:auto;margin-right:auto}
+#libraryAbout .about-books{margin:70px 0 30px;scroll-margin-top:90px}
+#libraryAbout .about-books>p{max-width:700px}
 #libraryAbout .about-book-groups{columns:3 280px!important;column-gap:44px}
 #libraryAbout .about-closing{margin-top:3rem}
 .release-log{list-style:none;margin:24px 0 0;padding:0}
@@ -507,5 +510,5 @@ input,select{border-color:#d4cab9}
 .release-log time{display:block;font:600 15px/1.3 var(--sans);color:var(--rubric)}
 .release-log h4{font:500 22px/1.3 var(--serif);margin:4px 0 8px}
 .release-log p{margin:0}
-@media(max-width:600px){#libraryAbout>h1{font-size:36px}#libraryAbout>p{font-size:18px}#libraryAbout .about-part{margin-top:44px}#libraryAbout .about-part>h3,#libraryAbout .about-books>h3{font-size:26px}#libraryAbout .about-books{width:auto;margin:52px 0 24px}#libraryAbout .about-nav{font-size:15px}#libraryAbout .about-nav a:not(:last-child)::after{margin:0 10px}}
+@media(max-width:600px){#libraryAbout>blockquote.about-closing{padding:0}#libraryAbout .about-part{margin-top:44px}#libraryAbout .about-part>h3,#libraryAbout .about-books>h3{font-size:26px}#libraryAbout .about-books{width:auto;margin:52px 0 24px}#libraryAbout .about-nav{font-size:15px}#libraryAbout .about-nav a:not(:last-child)::after{margin:0 10px}}
 @media(max-width:600px){#libraryAbout .about-nav{display:grid;grid-template-columns:1fr 1fr;gap:2px 16px}#libraryAbout .about-nav a:not(:last-child)::after{display:none}}
