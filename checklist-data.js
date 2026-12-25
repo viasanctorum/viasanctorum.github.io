@@ -7781,6 +7781,28 @@ const OFS_CATALOGUE={
       "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
     },
     {
+      "id": "supplement-reading-matilde-salem",
+      "name": "Matilde Salem",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "ANS – Agenzia Info Salesiana · RMG – 60th anniversary of Servant of God Matilde Salem’s death",
+        "https://infoans.org/en/component/k2/item/12324"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-matilde-salem"
+      ],
+      "currentStatuses": [
+        "Servant of God"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
       "id": "supplement-reading-butler-salome-cracow",
       "name": "Salome of Cracow",
       "catalogueLabel": "Supplement",
@@ -7946,9 +7968,9 @@ const OFS_CATALOGUE={
   "summary": {
     "catalogueEntries": 305,
     "secularLeads": 73,
-    "mappedEntries": 164,
+    "mappedEntries": 165,
     "readingEntries": 57,
     "partialEntries": 1,
-    "supplements": 38
+    "supplements": 39
   }
 };
