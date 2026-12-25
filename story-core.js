@@ -128,7 +128,7 @@ function witnessMatchSet(records,query){
  for(const p of c.native)if(!out.has(p)&&nativeNameHit(p,query))out.add(p);
  if(c.queries.size>100)c.queries.clear();c.queries.set(key,out);return out;}
 // Prepare every record's search text in idle moments after the page is drawn, so the first typed letter does not wait for it.
-function warmWitnessSearch(records){if(typeof window==='undefined')return;let i=0;const step=deadline=>{const clock=typeof performance!=='undefined'?performance:Date,end=clock.now()+12;if(!i)witnessNameRank(records[0]);do{const p=records[i++];if(p){witnessSearchText(p);witnessScoreFields(p);}}while(i<records.length&&(deadline&&deadline.timeRemaining&&!deadline.didTimeout?deadline.timeRemaining()>2:clock.now()<end));if(i<records.length)next();},next=()=>window.requestIdleCallback?requestIdleCallback(step,{timeout:1500}):setTimeout(step,40);next();}
+function warmWitnessSearch(records,done){if(typeof window==='undefined'){if(done)done();return;}let i=0;const step=deadline=>{const clock=typeof performance!=='undefined'?performance:Date,end=clock.now()+12;if(!i)witnessNameRank(records[0]);do{const p=records[i++];if(p){witnessSearchText(p);witnessScoreFields(p);}}while(i<records.length&&(deadline&&deadline.timeRemaining&&!deadline.didTimeout?deadline.timeRemaining()>2:clock.now()<end));if(i<records.length)next();else if(done)done();},next=()=>window.requestIdleCallback?requestIdleCallback(step,{timeout:1500}):setTimeout(step,40);next();}
 // Life texts that arrive later (lives-data files) change the search text of the records that have a life: drop those texts and every cached match.
 function witnessSearchReset(records){for(const m of [witnessGroupCache,witnessRawCache,nativeQueryCache,witnessScoreMaps])m.clear();if(records)for(const p of records){if(p&&(p.life||p.lifeFrom))witnessSearchCache.delete(p);}else witnessSearchCache=new WeakMap();witnessTermCache=new WeakMap();}
 function witnessNarrative(p,{heading=true,reflection=false}={}){const s=storyFor(p);if(!s)return `<div class="witness-prose"><p>${storyEscape(p.bio)}</p></div>`;return `${heading?`<h3 class="witness-title">${storyEscape(s.title)}</h3>`:''}${s.attribution?`<p class="small-note"><a href="${storyEscape(s.attribution.url)}" target="_blank" rel="noopener">${storyEscape(s.attribution.label)}</a></p>`:''}<div class="witness-prose">${storyParagraphs(s.context)}${storyParagraphs(s.turningPoint)}${s.quote?`<blockquote><p>“${storyEscape(s.quote.text)}”</p><footer><cite>${storyEscape(s.quote.speaker)}</cite><span>${storyEscape(s.quote.context)}</span><a href="${storyEscape(s.quote.source[1])}" target="_blank" rel="noopener">Read the testimony</a></footer></blockquote>`:''}${storyParagraphs(s.witness)}</div>${virtueTagLinks(p)}${reflection&&s.reflection?`<aside class="reflection-pause"><p class="small-eyebrow">Pause and reflect</p><p>${storyEscape(s.reflection)}</p></aside>`:''}`;}
@@ -227,11 +227,15 @@ function personPlacesHTML(p){const places=personPlaces(p);if(places.length<2)ret
 const lifeTexts={state:'',waiters:[]};
 function lifeTextTags(){try{return typeof document!=='undefined'&&typeof document.querySelectorAll==='function'?[...document.querySelectorAll('script[data-later]')]:[];}catch{return [];}}
 function lifeTextsPending(){return lifeTexts.state!=='ready'&&lifeTextTags().length>0;}
-function loadLifeTexts(){if(lifeTexts.state)return;const tags=lifeTextTags();lifeTexts.state='loading';let left=tags.length;
- const done=()=>{if(--left>0)return;lifeTexts.state='ready';for(const fn of lifeTexts.waiters.splice(0)){try{fn();}catch(e){setTimeout(()=>{throw e;});}}};
- if(!left){left=1;done();return;}for(const t of tags){const s=document.createElement('script');s.src=t.src;s.async=false;s.onload=s.onerror=done;document.head.append(s);}}
+let lifeTextsTyped=0;if(typeof document!=='undefined'&&typeof document.addEventListener==='function')document.addEventListener('input',()=>{lifeTextsTyped=Date.now();},true);
+// Both files download at once (preload), but each runs only when the reader has not typed for a moment, so a large file never freezes typing. A feature that needs the texts now (whenLifeTexts) does not wait.
+function loadLifeTexts(){if(lifeTexts.state)return;const tags=lifeTextTags();lifeTexts.state='loading';
+ const done=()=>{lifeTexts.state='ready';for(const fn of lifeTexts.waiters.splice(0)){try{fn();}catch(e){setTimeout(()=>{throw e;});}}};
+ if(!tags.length){done();return;}
+ for(const t of tags){try{const l=document.createElement('link');l.rel='preload';l.as='script';l.href=t.src;document.head.append(l);}catch{}}
+ let i=0;const next=()=>{if(i>=tags.length){done();return;}const wait=lifeTexts.urgent?0:1200-(Date.now()-lifeTextsTyped);if(wait>0){setTimeout(next,wait);return;}const s=document.createElement('script');s.src=tags[i++].src;s.onload=s.onerror=()=>setTimeout(next,0);document.head.append(s);};next();}
 function afterLifeTexts(fn){if(lifeTextsPending())lifeTexts.waiters.push(fn);else fn();}
-function whenLifeTexts(fn){afterLifeTexts(fn);if(lifeTextsPending())loadLifeTexts();}
+function whenLifeTexts(fn){afterLifeTexts(fn);if(lifeTextsPending()){lifeTexts.urgent=true;loadLifeTexts();}}
 if(typeof window!=='undefined'&&typeof document!=='undefined'&&typeof document.addEventListener==='function'&&lifeTextTags().length){
  const start=()=>{if(lifeTexts.state)return;if(typeof window.requestIdleCallback==='function')window.requestIdleCallback(loadLifeTexts,{timeout:1000});else setTimeout(loadLifeTexts,200);};
  if(document.readyState==='complete')start();else{document.addEventListener('DOMContentLoaded',start,{once:true});window.addEventListener('load',start,{once:true});}}
