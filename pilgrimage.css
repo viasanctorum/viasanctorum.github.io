@@ -335,7 +335,7 @@ input,select{border-color:#d4cab9}
 .calendar-controls input,.calendar-controls select{height:44px;min-height:44px;box-sizing:border-box;margin:0;padding:10px 12px;font:16px/1.2 var(--sans);border:1px solid var(--rule);border-radius:4px;background-color:#fffdf9;color:var(--ink);appearance:none;-webkit-appearance:none}
 .calendar-controls select{padding-right:36px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14'%3E%3Cpath d='m3 5 4 4 4-4' fill='none' stroke='%235b554b' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-position:right 12px center;background-size:14px;background-repeat:no-repeat}
 .calendar-controls input:disabled{opacity:1;color:#837b6e;-webkit-text-fill-color:#837b6e}
-.source-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:min(100%,450px);box-sizing:border-box}
+.source-switch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:min(100%,600px);box-sizing:border-box}
 .source-switch button{min-height:44px;box-sizing:border-box;padding:8px 12px;font-size:16px;line-height:1.2}
 @media(max-width:900px){.calendar-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){
@@ -354,6 +354,9 @@ input,select{border-color:#d4cab9}
  .calendar-controls{gap:14px 12px}
  .calendar-controls label{font-size:15px}
  .source-switch button{font-size:15px;padding:8px}
+ .source-switch{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .source-switch button:nth-child(2n){border-right:0}
+ .source-switch button:nth-child(-n+2){border-bottom:1px solid #d4cab9}
 }
 
 #todayCalendar .day-date{margin:0}
@@ -409,7 +412,7 @@ input,select{border-color:#d4cab9}
 
 .about-book-group[data-book-group="church"]{grid-column:1/-1}
 
-@media(max-width:600px){#liveFamilyRow{flex-direction:column;gap:7px}#liveFamilyRow .witness-tags{width:100%}.family-browser-tags{max-height:440px;overflow:auto;overscroll-behavior:contain}}
+@media(max-width:600px){.live-tag-row{flex-direction:column;gap:7px}.live-tag-row .witness-tags{width:100%}.live-tag-label{padding-top:0}.family-browser-tags{max-height:440px;overflow:auto;overscroll-behavior:contain}}
 
 .about-title-list{margin:0 0 1.5rem;display:grid;gap:.35rem 0}
 .about-title-list dt{font-weight:600;margin-top:.6rem}
@@ -455,3 +458,31 @@ input,select{border-color:#d4cab9}
 .about-book-list .book-summary{margin:2px 0 0;line-height:1.4;font-size:.88em}
 .about-book-groups{display:block!important;columns:2 240px;column-gap:40px}.about-book-group{break-inside:auto;margin-bottom:22px}.about-book-group h4{break-after:avoid}.about-book-list li{break-inside:avoid;page-break-inside:avoid}.book-publisher{font-size:.85em;white-space:nowrap;margin-left:.25em}.book-copyright-note{font-size:.9rem;line-height:1.6;max-width:68ch;margin:1.2rem 0 .6rem;opacity:.85}
 #todayCalendar .day-more .day-names{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 0;margin:6px 0 0;padding:0;list-style:none}#todayCalendar .day-more .day-entry{display:inline-flex;align-items:baseline;margin:0;padding:0}#todayCalendar .day-more .day-entry:not(:last-child)::after{content:"·";margin:0 .6rem;opacity:.5}
+.saved-transfer{margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}.saved-transfer h2{font:400 24px/1.25 var(--serif);margin:0 0 6px}.saved-transfer-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}label.quiet-button{cursor:pointer;display:inline-flex;align-items:center}.saved-places .place-state{font:13px/1.4 var(--sans);color:var(--green);font-weight:600}
+
+/* One person, one page: every pin of the person (tomb, relics, places of life) with its kind. */
+.person-places{margin:18px 0 22px;font:15px/1.55 var(--sans)}.person-places h3{font:italic 400 20px/1.3 var(--serif);color:var(--muted);margin:0 0 8px}.person-places ul{list-style:none;margin:0;padding:0}.person-places li{padding:9px 0;border-top:1px solid var(--rule,#e2dbcf)}.person-places li:first-child{border-top:0;padding-top:0}.person-places a{overflow-wrap:anywhere}.person-places .place-connection{display:block;font-size:14px;color:#746b5f}
+/* Compact day header on phones: date and day navigator on top, the celebrations folded under one line */
+.day-entries-toggle{display:none}
+@media(max-width:650px){
+ #todayCalendar .day-page{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"date choice" "nav nav" "entries entries";column-gap:10px;row-gap:8px;align-items:center}
+ #todayCalendar .day-controls{display:contents}
+ #todayCalendar .day-date-block{grid-area:date;display:block}
+ #todayCalendar .day-date{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:8px;row-gap:0}
+ #todayCalendar .day-numeral{font-size:40px;line-height:1}
+ #todayCalendar .day-month{font-size:22px;margin:0}
+ #todayCalendar .day-week{flex-basis:100%;font-size:13px;margin:0}
+ #todayCalendar .day-navigation{grid-area:nav;display:flex;justify-content:space-between;gap:6px;margin:0}
+ #todayCalendar .day-navigation .day-step{flex:1 1 0;text-align:center;padding:9px 4px;min-height:40px;box-sizing:border-box}
+ #todayCalendar .date-choice{grid-area:choice;margin:0;display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+ #todayCalendar .date-choice span{font-size:12px}
+ #todayCalendar .date-choice input{font-size:15px;padding:6px;max-width:150px}
+ #todayCalendar .day-entries{grid-area:entries;padding-top:0}
+ #todayCalendar .day-entries-toggle{display:flex;flex-direction:column;align-items:flex-start;width:100%;padding:9px 12px;border:1px solid #ddd3c3;border-radius:8px;background:#fffdf8;color:inherit;text-align:left;font:inherit;cursor:pointer}
+ #todayCalendar .day-entries-label{font:400 18px/1.3 var(--serif,Georgia,serif);color:var(--rubric,#a8281e)}
+ #todayCalendar .day-entries-hint{font-size:13px;color:#6f675b;margin-top:2px}
+ #todayCalendar .day-entries-hint::after{content:' ▾'}
+ #todayCalendar .day-entries-toggle[aria-expanded=true] .day-entries-hint::after{content:' ▴'}
+ #todayCalendar .day-entries-body{margin-top:10px}
+ #todayCalendar .entries-collapsed .day-entries-body{display:none}
+}

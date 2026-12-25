@@ -5889,14 +5889,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=30"
       ],
-      "state": "Not reviewed",
-      "mappedIds": [],
-      "reviewNote": "Catalogue lead only: current status, affiliation and burial require independent review.",
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-angela-truszkowska"
+      ],
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
       "readingIds": [],
-      "currentStatuses": [],
-      "statusReviewed": false,
-      "affiliationReviewed": false,
-      "locationReviewed": false
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-253",
@@ -7755,6 +7759,28 @@ const OFS_CATALOGUE={
       "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
     },
     {
+      "id": "supplement-reading-genoveffa-de-troia",
+      "name": "Genoveffa De Troia",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Voce di Padre Pio (Capuchin friars of San Giovanni Rotondo) · December 2015 issue, on the Venerable Genoveffa De Troia",
+        "https://www.vocedipadrepio.com/wp-content/uploads/2015_12_ita_5.pdf"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-genoveffa-de-troia"
+      ],
+      "currentStatuses": [
+        "Venerable"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
       "id": "supplement-reading-butler-salome-cracow",
       "name": "Salome of Cracow",
       "catalogueLabel": "Supplement",
@@ -7920,9 +7946,9 @@ const OFS_CATALOGUE={
   "summary": {
     "catalogueEntries": 305,
     "secularLeads": 73,
-    "mappedEntries": 162,
+    "mappedEntries": 164,
     "readingEntries": 57,
     "partialEntries": 1,
-    "supplements": 37
+    "supplements": 38
   }
 };

@@ -36445,8 +36445,10 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "Third Order"
       ],
-      "state": "Not reviewed",
-      "mappedIds": [],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-angela-truszkowska"
+      ],
       "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
@@ -36459,11 +36461,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
-      "affiliationReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-elizabeth-vendramini",
@@ -41841,9 +41845,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "Third Order"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-mary-theresa-ledochowska"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -41855,9 +41861,11 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
-      "affiliationReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -48644,9 +48652,9 @@ const HABIG_CATALOGUE={
   "summary": {
     "indexEntries": 1040,
     "eligibleLeads": 1038,
-    "mappedEntries": 214,
-    "readingEntries": 271,
-    "unmatchedLeads": 553,
+    "mappedEntries": 215,
+    "readingEntries": 272,
+    "unmatchedLeads": 551,
     "currentFranciscanCalendarCitations": 36
   }
 };

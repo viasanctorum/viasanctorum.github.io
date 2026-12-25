@@ -1,6 +1,6 @@
 'use strict';
 function siteSection(pathname,search){const params=new URLSearchParams(search),file=(pathname.split('/').pop()||'index').replace(/\.html$/i,'');return file==='map'||file==='atlas'?'map':file==='country-research'?'research':params.get('view')==='saved'?'saved':params.get('view')==='calendar'?'calendar':params.get('view')==='about'?'about':params.get('story')||params.get('view')==='explore'||params.has('tag')?'explore':'today';}
-function refreshSiteNavigation(){const section=siteSection(location.pathname,location.search);document.querySelectorAll('[data-site-nav]').forEach(a=>{if(a.dataset.siteNav===section)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});let n=0;try{const saved=JSON.parse(localStorage.getItem('via-sanctorum-reading')||'[]'),ids=new Set([...PLACES,...SACRED_SITES,...READING_LIVES,...CELEBRATIONS].map(p=>p.id));const visiting=JSON.parse(localStorage.getItem('via-sanctorum-route')||'[]');n=new Set([...(Array.isArray(saved)?saved:[]),...(Array.isArray(visiting)?visiting:[])].filter(id=>ids.has(id))).size;}catch{}document.querySelectorAll('[data-saved-count]').forEach(el=>el.textContent=n);}
+function refreshSiteNavigation(){const section=siteSection(location.pathname,location.search);document.querySelectorAll('[data-site-nav]').forEach(a=>{if(a.dataset.siteNav===section)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});let n=0;try{const saved=JSON.parse(localStorage.getItem('via-sanctorum-reading')||'[]'),ids=new Set([...PLACES,...SACRED_SITES,...READING_LIVES,...CELEBRATIONS].map(p=>p.id));const visiting=JSON.parse(localStorage.getItem('via-sanctorum-route')||'[]');n=new Set([...(Array.isArray(saved)?saved:[]),...(Array.isArray(visiting)?visiting:[])].filter(id=>ids.has(id))).size;}catch{}document.querySelectorAll('[data-saved-count]').forEach(el=>el.textContent=n);if(window.vsUpdateMore)window.vsUpdateMore();}
 refreshSiteNavigation();window.addEventListener('reading-list-changed',refreshSiteNavigation);window.addEventListener('popstate',refreshSiteNavigation);window.addEventListener('storage',refreshSiteNavigation);const siteHeader=document.querySelector('.site-header');if(siteHeader&&window.ResizeObserver)new ResizeObserver(()=>document.documentElement.style.setProperty('--site-header-height',siteHeader.offsetHeight+'px')).observe(siteHeader);
 
 /* Header search: one box on every page. On the map it searches places on the map; elsewhere it opens Explore with the query. On small screens a magnifier button opens it as a full-width row. */
@@ -24,13 +24,15 @@ refreshSiteNavigation();window.addEventListener('reading-list-changed',refreshSi
  const STOP=new Set(['von','vom','zu','der','die','das','de','di','da','do','dos','del','della','du','la','le','les','lo','el','los','las','van','y','e','et','und','en','the','of','and','a']);
  const TITLES=new Set(['saint','st','sts','saints','blessed','bl','venerable','ven','servant','san','santa','santo','sankt','sainte','beato','beata','beati','sao','santa','pope']);
  let index=null;
+ // Names in their own script: compared without spaces or dots, so "聖保祿 徐光啟" and "徐光啟" both find Paul Xu Guangqi.
+ const compact=s=>fold(s).replace(/[\u064b-\u065f\u0670]/g,'').replace(/[\s.,;:!?()"“”«»„·・\-‐]/g,'');
  function buildIndex(){
   const lists=[typeof PLACES!=='undefined'?PLACES:[],typeof SACRED_SITES!=='undefined'?SACRED_SITES:[],typeof READING_LIVES!=='undefined'?READING_LIVES:[],typeof CELEBRATIONS!=='undefined'?CELEBRATIONS:[]],seen=new Set(),out=[];
   for(const list of lists)for(const p of list){if(!p||!p.id||!p.name||seen.has(p.id))continue;seen.add(p.id);const d=p.discovery||{};
    const accounts=(p.habigAccount?1:0)+(p.leonAccounts||[]).length+(p.barthDevotions||[]).length+(p.dominicanShortLives?1:0)+(p.jesuitAccounts||[]).length;
    const weight=({Saint:4,Blessed:3,Venerable:2}[p.status]||1)+(/General Roman/i.test(p.calendar||'')?4:0)+(p.life||p.lifeFrom?2:0)+(p.witnessStory?1:0)+Math.min(3,accounts)+(p.lat!=null?1:0);
-   out.push({p,name:fold(p.name),names:fold([p.name,...(p.personAliases||[]),...(d.nameSearchAliases||[])].join(' | ')),place:fold([p.site,p.local,p.city,p.country,p.area,...(p.locationAliases||[])].filter(Boolean).join(' | ')),status:fold(p.status),weight});}
-  return out;}
+   out.push({p,name:fold(p.name),names:fold([p.name,...(p.personAliases||[]),...(d.nameSearchAliases||[]),...(p.nameAliasesNative||[]).map(x=>x.name)].join(' | ')),place:fold([p.site,p.local,p.city,p.country,p.area,...(p.locationAliases||[])].filter(Boolean).join(' | ')),status:fold(p.status),native:(p.nameAliasesNative||[]).map(x=>({n:compact(x.name),whole:/\s/.test(String(x.name).trim())})).filter(x=>/[^\u0000-\u024f\u1e00-\u1eff]/.test(x.n)).map(x=>({...x,whole:x.whole||/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u1100-\u11ff]/.test(x.n)})),weight});}
+  out.byId=new Map(out.map(e=>[e.p.id,e]));return out;}
  function groupsFor(q){let g=typeof searchWordGroups==='function'?searchWordGroups(q):fold(q).replace(/[.,;:!?()"“”«»„·・]/g,' ').split(/\s+/).filter(w=>w).map(w=>[w]);
   if(typeof searchWordGroups!=='function'&&g.length>1)g=g.filter(x=>!STOP.has(x[0]));
   g=g.map(x=>[...new Set(x.map(fold).filter(Boolean))]).filter(x=>x.length);
@@ -38,7 +40,10 @@ refreshSiteNavigation();window.addEventListener('reading-list-changed',refreshSi
   return rest.length?{rest,titles}:{rest:titles,titles:[]};}
  function hit(text,t){const i=text.indexOf(t);if(i<0)return 0;if(i===0)return 3;return /[a-z0-9]/.test(text[i-1])?(text.includes(' '+t)||text.includes('-'+t)||text.includes('('+t)?2:1):2;}
  function search(q){index=index||buildIndex();const {rest,titles}=groupsFor(q),typed=fold(q).replace(/[.,;:!?()"“”«»„·・]/g,' ').split(/\s+/).filter(w=>w&&(!titles.length||!TITLES.has(w))).join(' '),phrases=[...new Set([typed,rest.map(g=>g[1]||g[0]).join(' ')])].filter(x=>x.length>2);const scored=[];
+  const cq=compact(q);
   for(const e of index){let score=0,ok=true;
+   const nat=[...cq].length>1&&e.native.length?e.native.reduce((n,x)=>Math.max(n,x.n===cq?3:x.whole&&cq.includes(x.n)?2:x.n.includes(cq)?1:0),0):0;
+   if(nat){scored.push([150+nat*40+e.weight,e]);continue;}
    for(const g of rest){let best=0;for(const t of g){const n=hit(e.names,t);if(n){best=Math.max(best,(n===3?30:n===2?20:8)+(e.name.includes(t)?6:0));continue;}const pl=hit(e.place,t);if(pl)best=Math.max(best,pl>=2?5:2);}if(!best){ok=false;break;}score+=best;}
    if(!ok)continue;
    for(const g of titles){if(g.some(t=>e.status.includes(t)||/^(st|sts|san|santa|santo|sankt|sainte|sao)$/.test(t)&&e.status==='saint'||/^(bl|beato|beata|beati)$/.test(t)&&e.status==='blessed'))score+=4;else if(!rest.length){ok=false;break;}}
@@ -46,7 +51,9 @@ refreshSiteNavigation();window.addEventListener('reading-list-changed',refreshSi
    for(const ph of phrases){if(e.names.includes(ph)){score+=e.name.startsWith(ph)?40:20;if(e.name===ph)score+=40;break;}}
    scored.push([score+e.weight,e]);}
   scored.sort((a,b)=>b[0]-a[0]||a[1].p.name.length-b[1].p.name.length||a[1].p.name.localeCompare(b[1].p.name));
-  return {total:scored.length,items:scored.slice(0,MAX).map(x=>x[1]),terms:rest.flat()};}
+  // One person, one suggestion: a relic or tomb record leads to the person's one page.
+  const once=new Set(),uniq=[];for(const x of scored){const k=x[1].p.personOf||x[1].p.id;if(once.has(k))continue;once.add(k);uniq.push(index.byId.get(k)||x[1]);}
+  return {total:uniq.length,items:uniq.slice(0,MAX),terms:rest.flat()};}
  // Bold the part of the written name that matched, keeping accents as written.
  function marked(name,terms){const chars=[...name],map=[];let f='';chars.forEach((c,i)=>{const x=fold(c);for(let k=0;k<x.length;k++)map.push(i);f+=x;});
   let s=-1,len=0;for(const t of terms.slice().sort((a,b)=>b.length-a.length)){const i=f.indexOf(t);if(i>=0&&(s<0||i<s)){s=i;len=t.length;}}
@@ -63,7 +70,7 @@ refreshSiteNavigation();window.addEventListener('reading-list-changed',refreshSi
  function render(){const q=input.value.trim();lastQ=q;if(q.length<2){close();live.textContent='';return;}
   const t0=performance.now(),r=search(q);window.vsSuggestMs=performance.now()-t0;
   list.innerHTML=r.items.map((e,i)=>{const p=e.p,place=p.entityKind==='celebration'?'':[p.city,p.country].filter(Boolean).filter((x,k,a)=>a.indexOf(x)===k).join(', ');
-   return '<a role="option" aria-selected="false" tabindex="-1" class="site-suggest-item" id="siteSuggest-'+i+'" href="'+esc(keep('index.html?story='+encodeURIComponent(p.id)))+'"><span class="site-suggest-line"><span class="site-suggest-name notranslate" translate="no">'+marked(p.name,r.terms)+'</span>'+(p.years?'<span class="site-suggest-years">'+esc(p.years)+'</span>':'')+'</span><span class="site-suggest-meta">'+(p.status?'<span class="site-suggest-status">'+esc(p.status)+'</span>':'')+(p.status&&place?' · ':'')+esc(place)+'</span></a>';}).join('')
+   return '<a role="option" aria-selected="false" tabindex="-1" class="site-suggest-item" id="siteSuggest-'+i+'" href="'+esc(keep('index.html?story='+encodeURIComponent(p.id)))+'"><span class="site-suggest-line"><span class="site-suggest-name notranslate" translate="no">'+marked(String(p.name).split(/\s+—\s+/)[0],r.terms)+'</span>'+(p.years?'<span class="site-suggest-years">'+esc(p.years)+'</span>':'')+'</span><span class="site-suggest-meta">'+(p.status?'<span class="site-suggest-status">'+esc(p.status)+'</span>':'')+(p.status&&place?' · ':'')+esc(place)+'</span></a>';}).join('')
    +(r.items.length?'':'<p class="site-suggest-empty">No names or places match. The full search also reads every life.</p>')
    +'<a role="option" aria-selected="false" tabindex="-1" class="site-suggest-item site-suggest-all" id="siteSuggest-all" href="'+esc(allHref(q))+'">'+(onMap?'Search the map for':'See all results for')+' “<span class="notranslate" translate="no">'+esc(q)+'</span>”</a>';
   list.hidden=false;form.classList.add('suggest-open');input.setAttribute('aria-expanded','true');active=-1;input.removeAttribute('aria-activedescendant');
@@ -87,17 +94,17 @@ refreshSiteNavigation();window.addEventListener('reading-list-changed',refreshSi
 (function(){
  if(typeof document==='undefined'||typeof location==='undefined')return;
  const tabs=document.querySelector('.site-tabs');if(!tabs||document.querySelector('.site-lang'))return; // only ever one language selector
- const L={id:['Bahasa Indonesia','Situs ini berbahasa Inggris. Ingin membacanya dalam Bahasa Indonesia dengan Google Terjemahan?','Baca dalam Bahasa Indonesia','Terjemahan mesin; nama dan istilah bisa kurang tepat.'],
- es:['Español','Este sitio está en inglés. ¿Quiere leerlo en español con Google Traductor?','Leer en español','Traducción automática; los nombres y términos pueden no ser exactos.'],
+ const L={id:['Bahasa Indonesia','Situs ini berbahasa Inggris. Ingin membacanya dalam Bahasa Indonesia dengan Google Terjemahan?','Baca dalam Bahasa Indonesia','Terjemahan mesin. Nama dan istilah bisa kurang tepat.'],
+ es:['Español','Este sitio está en inglés. ¿Quiere leerlo en español con Google Traductor?','Leer en español','Traducción automática. Los nombres y términos pueden no ser exactos.'],
  it:['Italiano','Questo sito è in inglese. Vuoi leggerlo in italiano con Google Traduttore?','Leggi in italiano','Traduzione automatica: nomi e termini potrebbero non essere precisi.'],
- pt:['Português','Este site está em inglês. Deseja lê-lo em português com o Google Tradutor?','Ler em português','Tradução automática; nomes e termos podem não ser exatos.'],
+ pt:['Português','Este site está em inglês. Deseja lê-lo em português com o Google Tradutor?','Ler em português','Tradução automática. Nomes e termos podem não ser exatos.'],
  fr:['Français','Ce site est en anglais. Voulez-vous le lire en français avec Google Traduction ?','Lire en français','Traduction automatique : les noms et les termes peuvent être imprécis.'],
  de:['Deutsch','Diese Website ist auf Englisch. Möchten Sie sie mit Google Übersetzer auf Deutsch lesen?','Auf Deutsch lesen','Maschinelle Übersetzung – Namen und Begriffe können ungenau sein.'],
  pl:['Polski','Ta strona jest po angielsku. Czy chcesz ją czytać po polsku w Tłumaczu Google?','Czytaj po polsku','Tłumaczenie maszynowe – nazwy i terminy mogą być nieścisłe.'],
- nl:['Nederlands','Deze site is in het Engels. Wilt u hem in het Nederlands lezen met Google Translate?','Lezen in het Nederlands','Machinevertaling; namen en termen kunnen onnauwkeurig zijn.'],
+ nl:['Nederlands','Deze site is in het Engels. Wilt u hem in het Nederlands lezen met Google Translate?','Lezen in het Nederlands','Machinevertaling. Namen en termen kunnen onnauwkeurig zijn.'],
  uk:['Українська','Цей сайт англійською мовою. Бажаєте читати його українською за допомогою Google Перекладача?','Читати українською','Машинний переклад: імена та терміни можуть бути неточними.'],
- vi:['Tiếng Việt','Trang web này bằng tiếng Anh. Bạn có muốn đọc bằng tiếng Việt với Google Dịch không?','Đọc bằng tiếng Việt','Bản dịch máy; tên và thuật ngữ có thể chưa chính xác.'],
- tl:['Filipino','Nasa Ingles ang site na ito. Gusto mo bang basahin ito sa Filipino gamit ang Google Translate?','Basahin sa Filipino','Makinang pagsasalin; maaaring hindi eksakto ang mga pangalan at termino.'],
+ vi:['Tiếng Việt','Trang web này bằng tiếng Anh. Bạn có muốn đọc bằng tiếng Việt với Google Dịch không?','Đọc bằng tiếng Việt','Bản dịch máy. Tên và thuật ngữ có thể chưa chính xác.'],
+ tl:['Filipino','Nasa Ingles ang site na ito. Gusto mo bang basahin ito sa Filipino gamit ang Google Translate?','Basahin sa Filipino','Makinang pagsasalin. Maaaring hindi eksakto ang mga pangalan at termino.'],
  ja:['日本語','このサイトは英語です。Google 翻訳で日本語で読みますか？','日本語で読む','機械翻訳のため、人名や用語が不正確な場合があります。'],
  ko:['한국어','이 사이트는 영어로 되어 있습니다. Google 번역으로 한국어로 읽으시겠습니까?','한국어로 읽기','기계 번역이므로 이름과 용어가 정확하지 않을 수 있습니다.'],
  'zh-CN':['简体中文','本网站为英文。要使用 Google 翻译以中文阅读吗？','以中文阅读','机器翻译，人名和术语可能不准确。'],
@@ -140,3 +147,34 @@ refreshSiteNavigation();window.addEventListener('reading-list-changed',refreshSi
  document.body.append(card);
 })();
 
+
+/* All seven destinations stay reachable on narrow screens. When the tabs do not fit (phones, enlarged text),
+   the last ones move into a "More" disclosure at the end of the row. The links inside keep data-site-nav,
+   so the current page and the saved count stay marked there too. */
+(function(){if(typeof document==='undefined'||typeof document.querySelector!=='function')return;const header=document.querySelector('.site-header'),tabs=header&&typeof header.querySelector==='function'&&header.querySelector('.site-tabs');if(!header||!tabs||tabs.querySelector('.site-more'))return;
+ const links=[...tabs.querySelectorAll(':scope>a[data-site-nav]')];if(links.length<3)return;
+ const wrap=document.createElement('div');wrap.className='site-more';wrap.hidden=true;
+ wrap.innerHTML='<button type="button" class="site-more-button" aria-expanded="false" aria-controls="siteMorePanel">More<span aria-hidden="true"> ▾</span></button>';
+ const button=wrap.firstChild,panel=document.createElement('div');panel.className='site-more-panel';panel.id='siteMorePanel';panel.hidden=true;panel.setAttribute('aria-label','More destinations');
+ tabs.append(wrap);header.append(panel);
+ const open=v=>{panel.hidden=!v;button.setAttribute('aria-expanded',String(v));header.classList.toggle('more-open',v);};
+ button.addEventListener('click',()=>{open(panel.hidden);if(!panel.hidden)panel.querySelector('a')?.focus();});
+ panel.addEventListener('keydown',e=>{if(e.key==='Escape'){open(false);button.focus();}});
+ button.addEventListener('keydown',e=>{if(e.key==='Escape')open(false);});
+ document.addEventListener('pointerdown',e=>{if(!panel.hidden&&!panel.contains(e.target)&&!wrap.contains(e.target))open(false);});
+ let busy=false;
+ // When the current page is one of the folded destinations, the button shows its name ("Calendar ▾").
+ function mark(){const cur=links.find(a=>a.classList.contains('nav-overflow')&&a.getAttribute('aria-current')==='page');wrap.classList.toggle('has-current',!!cur);button.firstChild.textContent=cur?cur.textContent.trim():'More';button.setAttribute('aria-label',cur?'More destinations, current page '+cur.textContent.trim():'More destinations');}
+ window.vsUpdateMore=()=>{if(!busy)mark();};
+ function fit(){if(busy)return;busy=true;try{
+  links.forEach(a=>a.classList.remove('nav-overflow'));wrap.hidden=true;
+  const fits=()=>tabs.scrollWidth<=tabs.clientWidth&&header.scrollWidth<=header.clientWidth;
+  if(!fits()){wrap.hidden=false;for(let i=links.length-1;i>0&&!fits();i--)links[i].classList.add('nav-overflow');}
+  const hidden=links.filter(a=>a.classList.contains('nav-overflow'));
+  panel.replaceChildren(...hidden.map(a=>{const c=a.cloneNode(true);c.classList.remove('nav-overflow');return c;}));
+  if(!hidden.length)open(false);
+  mark();
+ }finally{busy=false;}}
+ fit();if(window.ResizeObserver){const ro=new ResizeObserver(()=>requestAnimationFrame(fit));ro.observe(header);ro.observe(tabs);}else window.addEventListener('resize',fit);
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+})();
