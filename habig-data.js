@@ -281,11 +281,11 @@ const HABIG_CATALOGUE={
         "Second Order",
         "Widow"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-ortolana-offreduccio"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -297,11 +297,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-catharine-queen-england",
@@ -324,11 +326,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Widow"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-catharine-queen-england"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -340,11 +342,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-angela-foligno",
@@ -694,11 +698,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-roger-todi"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -710,11 +714,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-odoric-pordenone",
@@ -1263,8 +1269,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -1406,11 +1414,11 @@ const HABIG_CATALOGUE={
         "Martyr",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-james-pieve"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -1425,11 +1433,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-angela-merici",
@@ -1510,11 +1520,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-brother-juniper"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -1526,11 +1536,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-john-gardener",
@@ -1843,8 +1855,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -2274,11 +2288,11 @@ const HABIG_CATALOGUE={
         "Widow",
         "Second Order"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-clare-rimini"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -2293,11 +2307,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-stephen-eckert",
@@ -2730,11 +2746,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-andrew-segni"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -2749,11 +2765,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-conrad-piacenza",
@@ -2866,8 +2884,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -3053,8 +3073,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -3297,11 +3319,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-francis-gonzaga"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -3313,11 +3335,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Servant of God"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-agnes-prague",
@@ -3712,8 +3736,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Servant of God"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -3873,8 +3899,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -3911,11 +3939,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-john-baptist-fabriano"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -3930,11 +3958,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-christopher-milan",
@@ -3968,12 +3998,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
-        "reading-butler-christopher-milan-dominican",
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-christopher-milan"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -3987,12 +4016,34 @@ const HABIG_CATALOGUE={
       ],
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
-      "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
-      "affiliationReviewed": true,
+      "identityReview": {
+        "reviewedAt": "2026-12-27",
+        "reason": "False homonymous match corrected: Habig's Blessed Christopher of Milan (13 March) is the Franciscan priest Christopher Macassoli, died 1485 at Vigevano; Butler's Christopher of Milan (1 March) is the Dominican preacher of Liguria, died 1484 at Taggia. Order, feast and place of death differ.",
+        "sources": [
+          [
+            "Habig (1979), printed p.184; supplied scan 232",
+            "https://archive.org/details/franciscanbookof0000habi/page/n231/mode/1up"
+          ],
+          [
+            "Santi e Beati · Beato Cristoforo Macassoli da Milano",
+            "https://www.santiebeati.it/dettaglio/44250"
+          ],
+          [
+            "CatholicSaints.Info · Blessed Christopher of Milan",
+            "http://catholicsaints.info/blessed-christopher-of-milan/"
+          ]
+        ]
+      },
+      "rejectedProfileIds": [
+        "reading-butler-christopher-milan-dominican"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-apollonia-bologna",
@@ -4428,11 +4479,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-mark-montegallo"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -4447,11 +4498,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-benvenute-osimo",
@@ -4664,8 +4717,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Venerable"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -5142,11 +5197,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-gandolph-binasco"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -5161,11 +5216,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-benedict-moor",
@@ -5281,11 +5338,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-john-penna"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -5297,11 +5354,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-maria-crescentia-hoss",
@@ -5470,8 +5529,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -5508,11 +5569,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-william-cufitella-scicli"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -5524,11 +5585,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-james-oldo",
@@ -5675,11 +5738,11 @@ const HABIG_CATALOGUE={
         "Martyr",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-william-ward"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -5691,11 +5754,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-innocent-berzo",
@@ -5982,11 +6047,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Religious brother"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-andrew-hibernon"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -6004,7 +6069,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-conrad-ascoli",
@@ -6420,11 +6485,11 @@ const HABIG_CATALOGUE={
         "Second Order",
         "Widow"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-anna-cross"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -6436,11 +6501,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Servant of God"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-zita-lucca",
@@ -6768,11 +6835,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Virgin"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-jane-cross"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -6784,11 +6851,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-paula-gabriela-mezzavacchi",
@@ -6924,11 +6993,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-gerard-lunel"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -6943,11 +7012,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Saint"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-crispin-viterbo",
@@ -7041,11 +7112,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-waldo-san-gimignano"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -7057,11 +7128,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-catherine-bologna",
@@ -7367,11 +7440,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-julian-valle"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -7383,11 +7456,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-benedict-urbino",
@@ -7897,11 +7972,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-ladislas-gielniow"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -7922,7 +7997,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-john-forest",
@@ -8013,11 +8088,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-bartholomew-pucci"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -8029,11 +8104,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-john-prado",
@@ -8133,8 +8210,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -8229,11 +8308,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Religious brother"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-benvenute-recanati"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -8245,11 +8324,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-mariana-jesus-paredes",
@@ -8349,8 +8430,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -9088,11 +9171,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-pacificus-cerano"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -9107,11 +9190,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-jolenta-poland",
@@ -9145,11 +9230,11 @@ const HABIG_CATALOGUE={
         "Second Order",
         "Widow"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-jolenta-poland"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -9161,11 +9246,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-anthony-padua",
@@ -9260,11 +9347,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-lawrence-villamagna"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -9279,11 +9366,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-orlando-roland-chius-i",
@@ -9479,11 +9568,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-peter-pisa"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -9495,11 +9584,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-matt-talbot",
@@ -9817,11 +9908,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-paul-paulutius-trinci"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -9833,11 +9924,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-jutta-thuringia",
@@ -9870,11 +9963,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Widow"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-jutta-thuringia"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -9886,11 +9979,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-guy-cortona",
@@ -9925,11 +10020,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-guy-cortona"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -9944,11 +10039,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-francis-porras",
@@ -10043,8 +10140,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -10144,8 +10243,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Servant of God"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -10172,11 +10273,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-bernard-quintavalle"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -10188,11 +10289,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-andrew-burgio",
@@ -10215,11 +10318,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-andrew-burgio"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -10231,11 +10334,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Venerable"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-elizabeth-portugal",
@@ -10378,8 +10483,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -10630,11 +10737,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-vitalis-bastia"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -10646,11 +10753,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Saint"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-john-jones-john-wall",
@@ -10732,11 +10841,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Widow"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-angelina-montegiove"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -10757,7 +10866,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-francis-solano",
@@ -10990,8 +11099,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -11069,11 +11180,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-peter-cresci"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -11088,11 +11199,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-oddino-barotti",
@@ -11434,8 +11547,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -11596,11 +11711,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-archangelo-calatafimi"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -11615,11 +11730,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-peter-mogliano",
@@ -11669,8 +11786,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -11904,8 +12023,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -12013,8 +12134,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -12041,11 +12164,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-anthony-margil"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -12057,11 +12180,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Venerable"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-agathangel-cassian",
@@ -12260,8 +12385,10 @@ const HABIG_CATALOGUE={
           ]
         ]
       },
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -12363,8 +12490,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -12641,11 +12770,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-roch-montpellier"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -12660,11 +12789,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Saint"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-vincent-aquila",
@@ -12698,11 +12829,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Religious brother"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-vincent-aquila"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -12714,11 +12845,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-louis-toulouse",
@@ -12993,8 +13126,10 @@ const HABIG_CATALOGUE={
           ]
         ]
       },
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Saint"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -13157,8 +13292,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -13378,8 +13515,10 @@ const HABIG_CATALOGUE={
           ]
         ]
       },
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -13506,11 +13645,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Martyr"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-john-francis-burte-apollinaris-morel-severin-girault-john-baptist-triquerie"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -13528,7 +13667,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-john-perugia-peter-sassoferrato",
@@ -13567,8 +13706,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -13655,11 +13796,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Martyr"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-thomas-tolentino-companions"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -13674,11 +13815,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-liberatus-lauro",
@@ -13731,8 +13874,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Saint"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -13937,8 +14082,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -14051,8 +14198,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -14089,11 +14238,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Religious brother"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-sanctes-montefabro"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -14105,11 +14254,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-peter-corpa-companions",
@@ -14247,11 +14398,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-thomas-foligno"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -14263,11 +14414,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-stigmata-francis",
@@ -14801,8 +14954,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -15121,8 +15276,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -15223,11 +15380,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-nicholas-forcapalena"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -15239,11 +15396,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-mary-magdalen-bentivoglio",
@@ -15266,11 +15425,11 @@ const HABIG_CATALOGUE={
         "Second Order",
         "Virgin"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-mary-magdalen-bentivoglio"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -15282,11 +15441,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Venerable"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-francis-assisi",
@@ -15340,9 +15501,10 @@ const HABIG_CATALOGUE={
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Matched to an existing reviewed corpus record",
       "currentStatuses": [
-        "Saint"
+        "Saint",
+        "Blessed"
       ],
-      "statusReviewed": false,
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": true
@@ -15379,11 +15541,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-mark-bologna"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -15395,11 +15557,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-maria-francesca-five-wounds",
@@ -15648,11 +15812,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "Third Order"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-pius-xii"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -15664,11 +15828,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Venerable"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-daniel-companions",
@@ -15737,11 +15903,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-victricius-weiss"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -15759,7 +15925,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-seraphin-montegranaro",
@@ -15868,8 +16034,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -15906,11 +16074,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-john-lobedau"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -15922,11 +16090,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-anna-apollonia-stadler",
@@ -16052,8 +16222,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -16106,8 +16278,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -16260,11 +16434,10 @@ const HABIG_CATALOGUE={
       ],
       "state": "Mapped",
       "mappedIds": [
-        "reading-butler-ursulines-valenciennes"
-      ],
-      "readingIds": [
+        "reading-butler-ursulines-valenciennes",
         "reading-habig-josephine-leroux"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -16514,8 +16687,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -16673,8 +16848,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -16700,11 +16877,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Widow"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-catharine-bosnia"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -16716,11 +16893,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-angelo-acri",
@@ -17627,11 +17806,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-john-peace"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -17660,11 +17839,13 @@ const HABIG_CATALOGUE={
           ]
         ]
       },
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-giovanna-signa",
@@ -17698,11 +17879,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Virgin"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-giovanna-signa"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -17714,11 +17895,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-elizabeth-hungary",
@@ -18073,11 +18256,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-magin-catala"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -18089,11 +18272,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Servant of God"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-john-baptist-bullaker",
@@ -18143,8 +18328,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -18548,8 +18735,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -18585,11 +18774,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-anthony-bonfadini"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -18601,11 +18790,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-bentivolio-buoni",
@@ -18638,11 +18829,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-bentivolio-buoni"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -18654,11 +18845,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-gerard-cagnoli",
@@ -18691,11 +18884,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Religious brother"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-gerard-cagnoli"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -18710,11 +18903,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-lucy-sancia",
@@ -18840,11 +19035,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-everard-witte"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -18856,11 +19051,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Servant of God"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-maria-giuseppa-rossello",
@@ -18994,11 +19191,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-gabriel-ferretti"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -19013,11 +19210,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-hugolinus-magalotti",
@@ -19111,10 +19310,10 @@ const HABIG_CATALOGUE={
       ],
       "state": "Mapped",
       "mappedIds": [
-        "reading-pietro-pettinaio"
+        "reading-pietro-pettinaio",
+        "reading-habig-thomas-tolentino-companions"
       ],
       "readingIds": [
-        "reading-habig-thomas-tolentino-companions",
         "reading-palmier-peter-of-siena"
       ],
       "currentStatus": "Blessed",
@@ -19159,11 +19358,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-innocent-chiusa"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -19175,11 +19374,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Servant of God"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-jane-luxembourg",
@@ -19257,11 +19458,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-nicholas-factor"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -19273,11 +19474,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-frances-schervier",
@@ -19376,8 +19579,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Venerable"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -19415,11 +19620,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-bartolo-san-gimignano"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -19434,11 +19639,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-conrad-offida",
@@ -19472,11 +19679,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-conrad-offida"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -19488,11 +19695,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-berthold-ratisbon",
@@ -19516,11 +19725,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-berthold-ratisbon"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -19532,11 +19741,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-elizabeth-austria",
@@ -19673,11 +19884,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-bernardin-fossa"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -19689,11 +19900,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-bernardin-busti",
@@ -19732,8 +19945,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -19759,11 +19974,11 @@ const HABIG_CATALOGUE={
         "Second Order",
         "Widow"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-constance-queen-aragon"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -19775,11 +19990,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-jacopone-todi",
@@ -19813,11 +20030,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-jacopone-todi"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -19829,11 +20046,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-jeremy-lambertenghi",
@@ -19867,11 +20086,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-jeremy-lambertenghi"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -19886,11 +20105,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-theodoric-coelde",
@@ -20080,8 +20301,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -20107,11 +20330,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Virgin"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-melchora-tasayco"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -20123,11 +20346,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-accursius",
@@ -20842,12 +21067,12 @@ const HABIG_CATALOGUE={
       ],
       "state": "Mapped",
       "mappedIds": [
-        "reading-habig-daniel-companions"
-      ],
-      "readingIds": [
-        "reading-butler-nilus-rossano",
+        "reading-habig-daniel-companions",
         "reading-habig-nicholas-forcapalena",
         "reading-habig-nicholas-factor"
+      ],
+      "readingIds": [
+        "reading-butler-nilus-rossano"
       ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
@@ -20861,7 +21086,8 @@ const HABIG_CATALOGUE={
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
       "currentStatuses": [
-        "Saint"
+        "Saint",
+        "Blessed"
       ],
       "statusReviewed": true,
       "affiliationReviewed": true,
@@ -22653,8 +22879,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -22697,8 +22925,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -22741,8 +22971,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -22784,8 +23016,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -23112,8 +23346,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -23447,8 +23683,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -23474,11 +23712,11 @@ const HABIG_CATALOGUE={
         "First Order",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-thomas-tolentino-companions"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -23490,11 +23728,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-francis-galvez",
@@ -23534,8 +23774,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -24545,11 +24787,11 @@ const HABIG_CATALOGUE={
         "Martyr",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-john-francis-burte-apollinaris-morel-severin-girault-john-baptist-triquerie"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -24567,7 +24809,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-cassian-nantes",
@@ -26953,11 +27195,11 @@ const HABIG_CATALOGUE={
         "Third Order",
         "Confessor"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-anthony-hungary"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -26969,11 +27211,13 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-francis-ypres",
@@ -27987,8 +28231,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -29901,11 +30147,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "First Order"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-palmier-lawrence-of-revello"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -29923,7 +30169,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-salvator-lilli-cappadocia",
@@ -31379,11 +31625,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "First Order"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-palmier-thaddeus-of-tocco"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -31401,7 +31647,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-henry-thyssen",
@@ -33881,8 +34127,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -35330,8 +35578,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -40163,11 +40413,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "Third Order"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-anna-rosa-gattorno"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -40185,7 +40435,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-frederick-gendre",
@@ -42772,11 +43022,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "Third Order"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-louis-and-zelie-martin"
       ],
+      "readingIds": [],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -42794,7 +43044,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-zelia-martin",
@@ -47199,8 +47449,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -47294,8 +47546,10 @@ const HABIG_CATALOGUE={
           ]
         ]
       },
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Saint"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -47469,8 +47723,10 @@ const HABIG_CATALOGUE={
           ]
         ]
       },
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -48664,8 +48920,8 @@ const HABIG_CATALOGUE={
   "summary": {
     "indexEntries": 1040,
     "eligibleLeads": 1038,
-    "mappedEntries": 215,
-    "readingEntries": 273,
+    "mappedEntries": 291,
+    "readingEntries": 197,
     "unmatchedLeads": 550,
     "currentFranciscanCalendarCitations": 36
   }

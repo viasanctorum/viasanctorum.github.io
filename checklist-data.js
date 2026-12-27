@@ -1754,18 +1754,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=23"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-louis-and-zelie-martin"
       ],
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
       "currentStatuses": [
         "Saint"
       ],
       "statusReviewed": true,
       "affiliationReviewed": true,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-075",
@@ -2027,8 +2027,10 @@ const OFS_CATALOGUE={
       "readingIds": [
         "reading-butler-martyrs-china-1"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Saint"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": true,
       "locationReviewed": false
     },
@@ -2493,16 +2495,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=26"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-roch-montpellier"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Saint"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-106",
@@ -2860,8 +2864,10 @@ const OFS_CATALOGUE={
       "readingIds": [
         "reading-habig-agnellus-pisa"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "locationReviewed": false
     },
@@ -2965,16 +2971,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=8"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-andrew-segni"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-126",
@@ -3268,16 +3276,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=25"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-archangelo-calatafimi"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-139",
@@ -3657,8 +3667,10 @@ const OFS_CATALOGUE={
       "readingIds": [
         "reading-habig-charles-blois"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "locationReviewed": false
     },
@@ -3720,17 +3732,20 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=11"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
-        "reading-butler-christopher-milan-dominican",
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-christopher-milan"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [
+        "reading-butler-christopher-milan-dominican"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": true,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-159",
@@ -3765,16 +3780,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=9"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-clare-rimini"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-161",
@@ -3844,8 +3861,10 @@ const OFS_CATALOGUE={
       "readingIds": [
         "reading-habig-davanzato-poggibonzi"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "locationReviewed": false
     },
@@ -3967,8 +3986,10 @@ const OFS_CATALOGUE={
       "readingIds": [
         "reading-habig-elizabeth-amodei"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "locationReviewed": false
     },
@@ -4243,16 +4264,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=33"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-gabriel-ferretti"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-181",
@@ -4266,16 +4289,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=14"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-gandolph-binasco"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-182",
@@ -4314,16 +4339,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=37"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-gerard-cagnoli"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-184",
@@ -4337,16 +4364,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=19"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-gerard-lunel"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Saint"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-185",
@@ -4506,16 +4535,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=21"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-guy-cortona"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-192",
@@ -4780,16 +4811,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=6"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-james-pieve"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-204",
@@ -4962,16 +4995,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=12"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-jeremy-lambertenghi"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-212",
@@ -4985,16 +5020,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=11"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-john-baptist-fabriano"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-213",
@@ -5248,12 +5285,11 @@ const OFS_CATALOGUE={
       ],
       "state": "Mapped",
       "mappedIds": [
-        "reading-butler-ursulines-valenciennes"
-      ],
-      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
-      "readingIds": [
+        "reading-butler-ursulines-valenciennes",
         "reading-habig-josephine-leroux"
       ],
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
       "currentStatuses": [
         "Blessed"
       ],
@@ -5279,8 +5315,10 @@ const OFS_CATALOGUE={
       "readingIds": [
         "reading-habig-julian-augustine"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "locationReviewed": false
     },
@@ -5317,16 +5355,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=20"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-lawrence-villamagna"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-227",
@@ -5367,8 +5407,10 @@ const OFS_CATALOGUE={
       "readingIds": [
         "reading-habig-liberatus-lauro"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Saint"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "locationReviewed": false
     },
@@ -5951,16 +5993,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=12"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-mark-montegallo"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-255",
@@ -6194,8 +6238,10 @@ const OFS_CATALOGUE={
       "readingIds": [
         "reading-habig-mary-crucifixa"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Venerable"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "locationReviewed": false
     },
@@ -6491,16 +6537,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=19"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-pacificus-cerano"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-279",
@@ -6585,16 +6633,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=21"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-peter-pisa"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-283",
@@ -6660,8 +6710,10 @@ const OFS_CATALOGUE={
       "readingIds": [
         "reading-habig-peter-treja"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "locationReviewed": false
     },
@@ -6754,8 +6806,10 @@ const OFS_CATALOGUE={
       "readingIds": [
         "reading-butler-pius-i"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Saint"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": true,
       "locationReviewed": false,
       "catalogueName": "Pope Pius I"
@@ -6987,8 +7041,10 @@ const OFS_CATALOGUE={
       "readingIds": [
         "reading-habig-thomas-florence"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
       "locationReviewed": false
     },
@@ -7004,16 +7060,18 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=14"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-thomas-tolentino-companions"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "reviewNote": "Mapped profiles retain their individual status, affiliation and location sources. A catalogue classification alone is not proof of profession.",
+      "readingIds": [],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": false,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "ofs-2023-301",
@@ -7815,6 +7873,490 @@ const OFS_CATALOGUE={
       "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
     },
     {
+      "id": "supplement-reading-palmier-thomasuccio-of-foligno",
+      "name": "Thomasuccio of Foligno",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Le Palmier séraphique, vol. 9 (1870s), p. 241",
+        "https://openlibrary.org/works/OL15881386W"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-palmier-thomasuccio-of-foligno"
+      ],
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-palmier-henry-prince-of-denmark",
+      "name": "Henry, prince of Denmark",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Le Palmier séraphique, vol. 3 (1870s), p. 345",
+        "https://openlibrary.org/works/OL15881386W"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-palmier-henry-prince-of-denmark"
+      ],
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-palmier-john-of-cagli",
+      "name": "John of Cagli",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Le Palmier séraphique, vol. 4 (1870s), p. 412",
+        "https://openlibrary.org/works/OL15881386W"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-palmier-john-of-cagli"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-palmier-constance-de-castro",
+      "name": "Constance de Castro",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Le Palmier séraphique, vol. 6 (1870s), p. 326",
+        "https://openlibrary.org/works/OL15881386W"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-palmier-constance-de-castro"
+      ],
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-anthony-hungary",
+      "name": "Anthony of Hungary",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 1003, 1004, 988; scan 1067",
+        "https://archive.org/details/franciscanbookof0000habi/page/n1067/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-anthony-hungary"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-pius-xii",
+      "name": "Pius XII",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 758, 759; scan 806",
+        "https://archive.org/details/franciscanbookof0000habi/page/n806/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-pius-xii"
+      ],
+      "currentStatuses": [
+        "Venerable"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-jutta-thuringia",
+      "name": "Jutta of Thuringia",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 465, 466, 467; scan 513",
+        "https://archive.org/details/franciscanbookof0000habi/page/n513/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-jutta-thuringia"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-vitalis-bastia",
+      "name": "Vitalis of Bastia",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 506, 507, 508; scan 554",
+        "https://archive.org/details/franciscanbookof0000habi/page/n554/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-vitalis-bastia"
+      ],
+      "currentStatuses": [
+        "Saint"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-giovanna-signa",
+      "name": "Jane of Signa",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 859, 860, 861; scan 907",
+        "https://archive.org/details/franciscanbookof0000habi/page/n907/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-giovanna-signa"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-catharine-bosnia",
+      "name": "Catharine of Bosnia",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 809, 810, 811; scan 857",
+        "https://archive.org/details/franciscanbookof0000habi/page/n857/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-catharine-bosnia"
+      ],
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-bartolo-san-gimignano",
+      "name": "Bartolo of San Gimignano",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 940, 941, 942; scan 988",
+        "https://archive.org/details/franciscanbookof0000habi/page/n988/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-bartolo-san-gimignano"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-melchora-tasayco",
+      "name": "Melchora Tasayco",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 972, 973, 974; scan 1020",
+        "https://archive.org/details/franciscanbookof0000habi/page/n1020/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-melchora-tasayco"
+      ],
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-catharine-queen-england",
+      "name": "Catherine of Aragon, Queen of England",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 13, 14, 15; scan 61",
+        "https://archive.org/details/franciscanbookof0000habi/page/n61/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-catharine-queen-england"
+      ],
+      "currentStatuses": [
+        "Locally remembered Catholic"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-william-cufitella-scicli",
+      "name": "William Cufitella of Scicli",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 256, 257, 258; scan 304",
+        "https://archive.org/details/franciscanbookof0000habi/page/n304/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-william-cufitella-scicli"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-jane-cross",
+      "name": "Jane of the Cross",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 323, 324, 325, 326; scan 371",
+        "https://archive.org/details/franciscanbookof0000habi/page/n371/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-jane-cross"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-waldo-san-gimignano",
+      "name": "Waldo",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 335, 336, 337; scan 383",
+        "https://archive.org/details/franciscanbookof0000habi/page/n383/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-waldo-san-gimignano"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-thomas-foligno",
+      "name": "Thomas of Foligno",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 698, 699, 700; scan 746",
+        "https://archive.org/details/franciscanbookof0000habi/page/n746/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-thomas-foligno"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-nicholas-forcapalena",
+      "name": "Nicholas of Forca Palena",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 739, 740; scan 787",
+        "https://archive.org/details/franciscanbookof0000habi/page/n787/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-nicholas-forcapalena"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-peter-cresci",
+      "name": "Peter Cresci",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 534, 535, 536; scan 582",
+        "https://archive.org/details/franciscanbookof0000habi/page/n582/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-peter-cresci"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-john-peace",
+      "name": "John of Peace",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 857, 858; scan 905",
+        "https://archive.org/details/franciscanbookof0000habi/page/n905/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-john-peace"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-habig-william-ward",
+      "name": "William Ward",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Habig · The Franciscan Book of Saints (1979), printed 263, 264, 265; scan 311",
+        "https://archive.org/details/franciscanbookof0000habi/page/n311/mode/1up"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-habig-william-ward"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
+      "id": "supplement-reading-egidio-bullesi",
+      "name": "Egidio Bullesi",
+      "catalogueLabel": "Supplement",
+      "catalogueBranch": "Third Order Secular",
+      "source": [
+        "Wikipedia · Egidio Bullesi",
+        "https://en.wikipedia.org/wiki/Egidio_Bullesi"
+      ],
+      "state": "Mapped",
+      "mappedIds": [
+        "reading-egidio-bullesi"
+      ],
+      "currentStatuses": [
+        "Venerable"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
+      "locationReviewed": true,
+      "supplement": true,
+      "reviewNote": "Supplement to the historic catalogue; consult the linked record for current status, affiliation and custody evidence."
+    },
+    {
       "id": "supplement-reading-butler-salome-cracow",
       "name": "Salome of Cracow",
       "catalogueLabel": "Supplement",
@@ -7980,9 +8522,9 @@ const OFS_CATALOGUE={
   "summary": {
     "catalogueEntries": 305,
     "secularLeads": 73,
-    "mappedEntries": 165,
-    "readingEntries": 59,
+    "mappedEntries": 206,
+    "readingEntries": 40,
     "partialEntries": 1,
-    "supplements": 39
+    "supplements": 61
   }
 };
