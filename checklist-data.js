@@ -4061,8 +4061,10 @@ const OFS_CATALOGUE={
       "readingIds": [
         "reading-palmier-florida-cevoli"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": true,
       "locationReviewed": false
     },
@@ -5486,8 +5488,10 @@ const OFS_CATALOGUE={
       "readingIds": [
         "reading-palmier-florida-cevoli"
       ],
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": true,
       "locationReviewed": false
     },
