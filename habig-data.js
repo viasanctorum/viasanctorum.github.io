@@ -26086,8 +26086,10 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
@@ -36494,9 +36496,11 @@ const HABIG_CATALOGUE={
       "historicalTags": [
         "Third Order"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "readingIds": [],
+      "readingIds": [
+        "reading-elisabetta-vendramini"
+      ],
       "currentStatus": null,
       "currentStatusReview": "Pending independent status review",
       "calendarReview": "Not reviewed",
@@ -36508,9 +36512,11 @@ const HABIG_CATALOGUE={
       "reviewNote": "Historical devotional catalogue. Its date is a reading assignment, not automatically a present feast or death date. Historical Confessor/Virgin/order tags do not establish a modern cause, current vocation, or current affiliation.",
       "burialReview": "Historical leads only; present custody, venue and coordinates unreviewed.",
       "identityReview": "Multilingual identity matching remains open",
-      "currentStatuses": [],
-      "statusReviewed": false,
-      "affiliationReviewed": false,
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
       "calendarReviewed": false,
       "locationReviewed": false
     },
@@ -48657,8 +48663,8 @@ const HABIG_CATALOGUE={
     "indexEntries": 1040,
     "eligibleLeads": 1038,
     "mappedEntries": 215,
-    "readingEntries": 272,
-    "unmatchedLeads": 551,
+    "readingEntries": 273,
+    "unmatchedLeads": 550,
     "currentFranciscanCalendarCitations": 36
   }
 };

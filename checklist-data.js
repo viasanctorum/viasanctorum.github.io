@@ -3936,13 +3936,17 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=13"
       ],
-      "state": "Location / affiliation review",
+      "state": "Reading profile",
       "mappedIds": [],
-      "reviewNote": "The congregation explains that her remains were mixed with others in the communal ossuary at Padua’s Cimitero Maggiore. An individual tomb at the motherhouse would be false. A future common-ossuary record needs a precise venue pin and explicit wording about commingled, unidentifiable remains.",
-      "readingIds": [],
-      "currentStatuses": [],
-      "statusReviewed": false,
-      "affiliationReviewed": false,
+      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
+      "readingIds": [
+        "reading-elisabetta-vendramini"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
       "locationReviewed": false
     },
     {
@@ -5215,13 +5219,17 @@ const OFS_CATALOGUE={
         "OFS USA · Mary Lou Coffman catalogue (2023 file; revised October 2022)",
         "https://www.secularfranciscansusa.org/wp-content/uploads/Franciscan-Saints-01-2023.pdf#page=7"
       ],
-      "state": "Not reviewed",
+      "state": "Reading profile",
       "mappedIds": [],
-      "reviewNote": "Catalogue lead only: current status, affiliation and burial require independent review.",
-      "readingIds": [],
-      "currentStatuses": [],
-      "statusReviewed": false,
-      "affiliationReviewed": false,
+      "reviewNote": "A sourced life and witness story are in the library. A separate map review remains open.",
+      "readingIds": [
+        "reading-giuseppe-nascimbeni"
+      ],
+      "currentStatuses": [
+        "Blessed"
+      ],
+      "statusReviewed": true,
+      "affiliationReviewed": true,
       "locationReviewed": false
     },
     {
@@ -7969,7 +7977,7 @@ const OFS_CATALOGUE={
     "catalogueEntries": 305,
     "secularLeads": 73,
     "mappedEntries": 165,
-    "readingEntries": 57,
+    "readingEntries": 59,
     "partialEntries": 1,
     "supplements": 39
   }
