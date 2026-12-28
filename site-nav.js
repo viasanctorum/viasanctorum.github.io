@@ -8,7 +8,7 @@ refreshSiteNavigation();if(typeof document!=='undefined'&&document.addEventListe
  const onMap=/(?:^|\/)(?:map|atlas)\.html$/i.test(location.pathname);
  const icon='<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>';
  const form=document.createElement('form');form.className='site-search';form.setAttribute('role','search');
- form.innerHTML='<label class="sr-only" for="siteSearchInput">Search saints, places and themes</label><input id="siteSearchInput" type="search" name="q" autocomplete="off" placeholder="'+(onMap?'Search places on the map':'Search saints, places, themes')+'"><button type="submit" aria-label="Search">'+icon+'</button>';
+ form.innerHTML='<label class="sr-only" for="siteSearchInput">Search saints, places, and themes</label><input id="siteSearchInput" type="search" name="q" autocomplete="off" placeholder="'+(onMap?'Search places on the map':'Search saints, places, themes')+'"><button type="submit" aria-label="Search">'+icon+'</button>';
  const params=new URLSearchParams(location.search);if(params.get('q'))form.querySelector('input').value=params.get('q');
  form.addEventListener('submit',ev=>{ev.preventDefault();const q=form.querySelector('input').value.trim();if(!q)return;location.href=(window.vsKeep||String)(onMap?'map.html?q='+encodeURIComponent(q):'index.html?view=explore&q='+encodeURIComponent(q)+'#discover');});
  const toggle=document.createElement('button');toggle.type='button';toggle.className='site-search-toggle';toggle.setAttribute('aria-label','Open search');toggle.setAttribute('aria-expanded','false');toggle.innerHTML=icon;
@@ -71,12 +71,15 @@ refreshSiteNavigation();if(typeof document!=='undefined'&&document.addEventListe
  function close(){list.hidden=true;active=-1;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');form.classList.remove('suggest-open');}
  function render(){const q=input.value.trim();lastQ=q;if(q.length<2){close();live.textContent='';return;}
   const t0=performance.now(),r=search(q);window.vsSuggestMs=performance.now()-t0;
+  // When fewer than three match, names close to the typed one (another spelling or language) are offered: "Margarete Bays" → Marguerite Bays.
+  const near=r.total<3&&typeof nameSuggest!=='undefined'?nameSuggest.suggest(q,{exclude:new Set(r.items.map(e=>e.p.id))}):[];
   list.innerHTML=r.items.map((e,i)=>{const p=e.p,place=p.entityKind==='celebration'?'':[p.city,p.country].filter(Boolean).filter((x,k,a)=>a.indexOf(x)===k).join(', ');
    return '<a role="option" aria-selected="false" tabindex="-1" class="site-suggest-item" id="siteSuggest-'+i+'" href="'+esc(keep('index.html?story='+encodeURIComponent(p.id)))+'"><span class="site-suggest-line"><span class="site-suggest-name notranslate" translate="no">'+marked(String(p.name).split(/\s+—\s+/)[0],r.terms)+'</span>'+(p.years?'<span class="site-suggest-years">'+esc(p.years)+'</span>':'')+'</span><span class="site-suggest-meta">'+(p.status?'<span class="site-suggest-status">'+esc(p.status)+'</span>':'')+(p.status&&place?' · ':'')+esc(place)+'</span></a>';}).join('')
    +(r.items.length?'':'<p class="site-suggest-empty">No names or places match. The full search also reads every life.</p>')
+   +(near.length?'<p class="site-suggest-dym">Did you mean '+near.map((p,i)=>'<a role="option" aria-selected="false" tabindex="-1" class="site-suggest-dym-name notranslate" translate="no" id="siteSuggest-near-'+i+'" href="'+esc(keep('index.html?story='+encodeURIComponent(p.id)))+'">'+esc(p.name)+'</a>'+(i<near.length-2?', ':i===near.length-2?(near.length>2?', or ':' or '):'')).join('')+'?</p>':'')
    +'<a role="option" aria-selected="false" tabindex="-1" class="site-suggest-item site-suggest-all" id="siteSuggest-all" href="'+esc(allHref(q))+'">'+(onMap?'Search the map for':'See all results for')+' “<span class="notranslate" translate="no">'+esc(q)+'</span>”</a>';
   list.hidden=false;form.classList.add('suggest-open');input.setAttribute('aria-expanded','true');active=-1;input.removeAttribute('aria-activedescendant');
-  live.textContent=r.items.length?(r.total>MAX?MAX+' of '+r.total:r.total)+' suggestions':'No suggestions';}
+  live.textContent=(r.items.length?(r.total>MAX?MAX+' of '+r.total:r.total)+' suggestions':'No suggestions')+(near.length?'. Did you mean '+(near.length>1?near.slice(0,-1).map(p=>p.name).join(', ')+(near.length>2?',':'')+' or ':'')+near[near.length-1].name+'?':'');}
  // Debounced: a pause of three times the last search time, between 30 and 120 ms, so results keep up with typing.
  input.addEventListener('input',()=>{clearTimeout(timer);if(input.value.trim().length<2){close();return;}timer=setTimeout(render,Math.min(120,Math.max(30,(window.vsSuggestMs||0)*3)));});
  const warm=()=>{if(!index){const t0=performance.now();index=buildIndex();window.vsSuggestIndexMs=performance.now()-t0;}};

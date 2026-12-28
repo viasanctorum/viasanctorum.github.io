@@ -91,3 +91,7 @@
 .site-more-panel [data-saved-count]{font-size:12px;background:#a8281e;color:#fff;padding:2px 6px;border-radius:12px}
 @media(max-width:360px){.site-brand{font-size:14px!important;letter-spacing:.8px!important;gap:7px!important}}
 @media(min-width:651px){.site-header .site-tabs{flex:0 .01 auto!important;min-width:0!important;overflow:hidden;justify-content:flex-start!important}.site-header .site-search{min-width:200px}.site-header .site-brand,.site-header .site-lang{flex-shrink:0}}
+/* "Did you mean" names under the header search, when few names match what was typed. */
+.site-suggest-dym{margin:2px 0 0;padding:8px 12px 6px;font:italic 15px/1.45 Alegreya,Georgia,serif;color:#756f65}
+.site-suggest-dym-name{font-style:normal;font-weight:500;color:#a8281e;text-decoration:underline;text-decoration-color:rgba(168,40,30,.35);text-underline-offset:2px;border-radius:4px;padding:1px 2px;margin:0 -2px}
+.site-suggest-dym-name:hover,.site-suggest-dym-name[aria-selected=true]{background:#f1e9dc;text-decoration-color:currentColor}

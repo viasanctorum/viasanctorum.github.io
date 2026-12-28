@@ -151,3 +151,12 @@ sup.life-ref a{text-decoration:none;color:#5c5448}
 .map-legend .legend-toggle{display:inline-flex;align-items:center;gap:.35em;font:inherit;color:inherit;background:none;border:1px solid transparent;border-radius:999px;padding:.15em .55em;cursor:pointer;white-space:nowrap}.map-legend .legend-toggle:hover{border-color:currentColor}.map-legend .legend-toggle:focus-visible{outline:2px solid currentColor;outline-offset:2px}.map-legend .legend-toggle.off{opacity:.45;text-decoration:line-through}.map-legend .legend-toggle.off .legend-dot{filter:grayscale(1)}
 /* On phones the category toggles appear with More tools, so the map itself stays clear. */
 @media(max-width:900px){body.map-only:has(.map-actions.tools-open):not(.map-results-open) .map-legend{display:flex;flex-wrap:wrap;left:12px;right:60px;bottom:50px;gap:2px 4px;padding:6px 8px;font-size:12px}}
+.ref-popover{position:fixed;z-index:2000;box-sizing:border-box;max-width:380px;padding:12px 14px 11px;background:#fffdf8;color:#2f2a24;border:1px solid #d9cfbe;border-radius:8px;box-shadow:0 8px 28px rgba(45,35,20,.18);font:17px/1.5 var(--serif,Georgia,serif);text-align:left;letter-spacing:0}
+.ref-popover p{margin:0 0 6px}
+.ref-popover-label{font:13px/1.4 var(--sans,Arial,sans-serif)!important;color:#7a705f}
+.ref-popover-cite a{color:inherit;text-decoration:underline;text-decoration-color:#bfae93;text-underline-offset:2px;overflow-wrap:anywhere}
+.ref-popover-cite a:hover{text-decoration-color:currentColor}
+.ref-popover-about{font-size:15px;color:#625a4e}
+.ref-popover-go{display:inline-block;margin-top:2px;font:14px/1.4 var(--sans,Arial,sans-serif);color:#5c5448}
+.ref-popover a:focus-visible{outline:2px solid #8a6d3b;outline-offset:2px}
+@media(max-width:600px){.ref-popover{font-size:16px}}
