@@ -3548,11 +3548,11 @@ const HABIG_CATALOGUE={
         "Confessor",
         "Priest"
       ],
-      "state": "Reading profile",
-      "mappedIds": [],
-      "readingIds": [
+      "state": "Mapped",
+      "mappedIds": [
         "reading-habig-john-joseph-cross"
       ],
+      "readingIds": [],
       "currentStatus": "Saint",
       "currentStatusReview": "Independent Church/order source reviewed2026-12-13",
       "calendarReview": "Scoped Franciscan ordo checked",
@@ -3611,7 +3611,7 @@ const HABIG_CATALOGUE={
       "statusReviewed": true,
       "affiliationReviewed": true,
       "calendarReviewed": true,
-      "locationReviewed": false
+      "locationReviewed": true
     },
     {
       "id": "habig-1979-philippa-lorraine",
@@ -48920,8 +48920,8 @@ const HABIG_CATALOGUE={
   "summary": {
     "indexEntries": 1040,
     "eligibleLeads": 1038,
-    "mappedEntries": 291,
-    "readingEntries": 197,
+    "mappedEntries": 292,
+    "readingEntries": 196,
     "unmatchedLeads": 550,
     "currentFranciscanCalendarCitations": 36
   }
