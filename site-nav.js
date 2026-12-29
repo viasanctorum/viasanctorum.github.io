@@ -175,7 +175,7 @@ refreshSiteNavigation();if(typeof document!=='undefined'&&document.addEventListe
  window.vsUpdateMore=()=>{if(!busy)mark();};
  function fit(){if(busy)return;busy=true;try{
   links.forEach(a=>a.classList.remove('nav-overflow'));wrap.hidden=true;
-  const fits=()=>tabs.scrollWidth<=tabs.clientWidth&&header.scrollWidth<=header.clientWidth;
+  const fits=()=>tabs.scrollWidth<=tabs.clientWidth+1&&header.scrollWidth<=header.clientWidth+1;
   if(!fits()){wrap.hidden=false;for(let i=links.length-1;i>0&&!fits();i--)links[i].classList.add('nav-overflow');}
   const hidden=links.filter(a=>a.classList.contains('nav-overflow'));
   panel.replaceChildren(...hidden.map(a=>{const c=a.cloneNode(true);c.classList.remove('nav-overflow');return c;}));
@@ -184,4 +184,23 @@ refreshSiteNavigation();if(typeof document!=='undefined'&&document.addEventListe
  }finally{busy=false;}}
  fit();if(window.ResizeObserver){const ro=new ResizeObserver(()=>requestAnimationFrame(fit));ro.observe(header);ro.observe(tabs);}else window.addEventListener('resize',fit);
  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+})();
+// Text size: Standard, Large, or Larger, remembered on this device. The head of each page applies the saved choice before drawing.
+(function(){if(typeof document==='undefined'||typeof document.querySelector!=='function')return;
+ const header=document.querySelector('.site-header'),tabs=header&&header.querySelector('.site-tabs');if(!header||!tabs||header.querySelector('.site-size'))return;
+ const root=document.documentElement,KEY='vs-text-size',SIZES=[['standard','Standard'],['large','Large'],['larger','Larger']];
+ const get=()=>{try{return localStorage.getItem(KEY)||'standard';}catch(e){return root.dataset.textSize||'standard';}};
+ const set=v=>{if(v==='standard')delete root.dataset.textSize;else root.dataset.textSize=v;try{v==='standard'?localStorage.removeItem(KEY):localStorage.setItem(KEY,v);}catch(e){}};
+ const wrap=document.createElement('div');wrap.className='site-size notranslate';wrap.setAttribute('translate','no');
+ wrap.innerHTML='<button type="button" class="site-size-button" aria-haspopup="true" aria-expanded="false" aria-controls="siteSizeMenu" aria-label="Text size" title="Text size"><span aria-hidden="true">Aa</span></button><div class="site-size-menu" id="siteSizeMenu" role="radiogroup" aria-label="Text size" hidden><p>Text size</p>'+SIZES.map(([k,l])=>'<button type="button" role="radio" data-size="'+k+'">'+l+'</button>').join('')+'</div>';
+ const lang=header.querySelector('.site-lang');(lang||tabs).after(wrap);if(lang)lang.before(wrap);
+ const btn=wrap.querySelector('.site-size-button'),menu=wrap.querySelector('.site-size-menu');
+ const mark=()=>{const v=get();menu.querySelectorAll('[data-size]').forEach(b=>b.setAttribute('aria-checked',String(b.dataset.size===v)));};
+ const close=()=>{menu.hidden=true;btn.setAttribute('aria-expanded','false');};
+ btn.addEventListener('click',e=>{e.stopPropagation();menu.hidden=!menu.hidden;btn.setAttribute('aria-expanded',String(!menu.hidden));if(!menu.hidden){mark();const c=menu.querySelector('[aria-checked=true]');if(c)c.focus();}});
+ menu.addEventListener('click',e=>{const b=e.target.closest('[data-size]');if(!b)return;set(b.dataset.size);mark();});
+ menu.addEventListener('keydown',e=>{const all=[...menu.querySelectorAll('[data-size]')],i=all.indexOf(document.activeElement);if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();all[(i+(e.key==='ArrowDown'?1:all.length-1))%all.length].focus();}});
+ document.addEventListener('click',e=>{if(!wrap.contains(e.target))close();});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
+ mark();
 })();
