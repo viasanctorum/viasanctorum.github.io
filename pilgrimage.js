@@ -83,7 +83,7 @@ function renderTagBrowser(){
   if(!tags.length)return '';
   return '<section class="tag-browser-group"><h3>'+storyEscape(group.label)+'</h3><div class="witness-tags">'+tags.map(t=>tagToggleHTML(t,{count:true})).join('')+'</div></section>';
  }).join('')||'<p class="small-note">No matching tags.</p>';
- home$('#tagBrowserFamilies').innerHTML=families.length?'<div class="witness-tags family-browser-tags">'+families.map(f=>familyTagLink(f.label,f.count)).join('')+'</div>':'<p class="small-note">No matching orders or communities.</p>';
+ home$('#tagBrowserFamilies').innerHTML=families.length?'<div class="witness-tags family-browser-tags">'+(query?families:FEATURED_FAMILIES.map(n=>families.find(f=>f.label===n)).filter(Boolean)).map(f=>familyTagLink(f.label,f.count)).join('')+'</div>':'<p class="small-note">No matching orders or communities.</p>';
  home$('#tagBrowserGroups').hidden=tagBrowserMode!=='topics';home$('#tagBrowserFamilies').hidden=tagBrowserMode!=='families';
  home$('#browseTopics').setAttribute?.('aria-pressed',String(tagBrowserMode==='topics'));home$('#browseFamilies').setAttribute?.('aria-pressed',String(tagBrowserMode==='families'));
  home$('#tagBrowserCount').textContent=tagBrowserMode==='families'?families.length+' orders & communities':rows.length+' '+(rows.length===1?'tag':'tags');
