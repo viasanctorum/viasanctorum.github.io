@@ -582,3 +582,7 @@ input,select{border-color:#d4cab9}
 .did-you-mean[hidden]{display:none}
 .did-you-mean a{font-style:normal;color:#a8281e;text-decoration:underline;text-decoration-color:rgba(168,40,30,.35);text-underline-offset:3px}
 .did-you-mean a:hover,.did-you-mean a:focus-visible{text-decoration-color:currentColor}
+
+/* a group heading never stands alone at the foot of a column: it travels with its first book */
+.book-group-start{break-inside:avoid;-webkit-column-break-inside:avoid;page-break-inside:avoid}
+.book-group-start .about-book-list{margin:0}
